@@ -1,4 +1,4 @@
-autopilot publicdata @ 2026-11-29T19:31:58
+autopilot publicdata @ 2026-11-29T21:23:03
 
 ETL db: C:\WORKBENCH_V5\data\hampton_roads.db
   [hmda] fresh (pulled within 30 days) - skipping
