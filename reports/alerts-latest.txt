@@ -1,4 +1,4 @@
-autopilot alerts @ 2026-11-30T08:36:41
+autopilot alerts @ 2026-11-30T09:38:07
 
 alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
 OPEN alerts (carried forward): 4699 - new_mf 4691, units_jump 8
