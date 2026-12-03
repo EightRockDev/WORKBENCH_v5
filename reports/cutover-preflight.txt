@@ -1,4 +1,4 @@
-autopilot preflight @ 2026-12-03T14:21:35
+autopilot preflight @ 2026-12-03T15:19:35
 
     (no local deals tables - pilot Postgres migrated at flip)
 
