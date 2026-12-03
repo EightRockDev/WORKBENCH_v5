@@ -1,4 +1,4 @@
-autopilot backbonestats @ 2026-12-03T16:19:05
+autopilot backbonestats @ 2026-12-03T17:59:27
 
 Properties on the backbone, per metro/market:
 market                properties
@@ -7,10 +7,10 @@ Nashville                287,988
 Greensboro               215,748
 Winston-Salem            167,648
 Raleigh                  134,174
-Durham-Chapel Hill       129,686
+Durham-Chapel Hill       129,682
 Richmond                  72,925
 Atlanta                   69,157
-TOTAL                  1,549,435
+TOTAL                  1,549,431
 
 Multifamily unit stats (units >= 10), per city:
 city                count   min  median    max
