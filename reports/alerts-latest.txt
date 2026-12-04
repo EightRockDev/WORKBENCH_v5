@@ -1,7 +1,6 @@
-autopilot alerts @ 2026-12-04T14:43:48
+autopilot alerts @ 2026-12-04T15:21:45
 
 alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
-  closed 1 stale alert(s) whose property no longer qualifies as multifamily
 OPEN alerts (carried forward): 4699 - new_mf 4691, units_jump 8
   showing the 25 most recent of 4699
   [new_mf] New multifamily on the backbone: 8R-37067-79420e34b9a6  (40 units · Winston-Salem)
