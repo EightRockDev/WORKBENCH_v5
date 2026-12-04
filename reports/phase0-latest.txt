@@ -1,10 +1,7 @@
-autopilot phase0 @ 2026-12-04T05:29:26
-
-phase0: inputs unchanged since the last build - rebuild skipped (ER_PHASE0_FORCE=1 to force).
-Last full report follows so the gate numbers stay in this cycle's report file:
+autopilot phase0 @ 2026-12-04T06:51:59
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,235,932
+Assessor records available: 4,235,930
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,554  .../Accela_base_map_pro/MapServer/0
@@ -15,7 +12,7 @@ Assessor feeds present (Hampton Roads):
   Hampton            51,800  .../VA_Parcels/FeatureServer/0
   Newport News       54,441  .../Parcel/MapServer/0
   Norfolk            81,289  .../data.norfolk.gov/resource/ere7-kake.json
-  Norfolk            74,295  .../data.norfolk.gov/resource/qva7-tzrf.json
+  Norfolk            74,293  .../data.norfolk.gov/resource/qva7-tzrf.json
   Norfolk            10,295  .../data.norfolk.gov/resource/ykcq-76im.json
   Portsmouth         36,464  .../Parcels/FeatureServer/3
   Portsmouth         36,241  .../Parcels_Real_Estate_View/FeatureServer/3
@@ -30,10 +27,10 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 36 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,293,125
-parcels normalized:        3,293,125
+muni records scanned:      3,293,123
+parcels normalized:        3,293,123
 multifamily (>= 10 units): 7,998
-written to properties_8r:  3,293,125
+written to properties_8r:  3,293,123
 provisional (no-APN) ids:  1,166
 units derived from address points: 1,347  (skipped non-residential: 11,958)
 units bridged by geometry: 273  (Richmond 167, Atlanta 98, Hampton 2, Norfolk 2, Suffolk 2, Chesapeake 1, Raleigh 1)
