@@ -1,4 +1,4 @@
-autopilot pendingusers @ 2026-12-04T03:30:00
+autopilot pendingusers @ 2026-12-04T04:30:06
 
 PENDING APPROVAL: 0
   (none - no users waiting)
