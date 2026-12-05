@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-04T17:15:33
+autopilot pull @ 2026-12-04T19:17:15
 
 WORKBENCH muni-data ETL — 2026-12-04
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -59,6 +59,7 @@ WORKBENCH muni-data ETL — 2026-12-04
   [OK] Atlanta/assessor                           244 records
   [fresh] Atlanta/assessor: pulled within 3 days - keeping 224 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           224 records
+  [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,363 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61363 records
   [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,157 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61157 records
