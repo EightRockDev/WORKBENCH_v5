@@ -1,4 +1,4 @@
-autopilot phase0 @ 2026-12-04T17:41:47
+autopilot phase0 @ 2026-12-04T19:29:47
 
 Database: C:\WORKBENCH_V5\data\workbench.db
 Assessor records available: 4,236,040
@@ -24,7 +24,7 @@ Assessor feeds present (Hampton Roads):
   Virginia Beach    135,362  .../CAD_Basemap/FeatureServer/13
 
 Building the Eight Rock property backbone (properties_8r)...
-  [rent-signal] listings ingest: 36 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
+  [rent-signal] listings ingest: 37 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
 muni records scanned:      3,293,233
