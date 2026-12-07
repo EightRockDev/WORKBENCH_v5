@@ -1,10 +1,7 @@
-autopilot phase0 @ 2026-12-07T12:18:12
-
-phase0: inputs unchanged since the last build - rebuild skipped (ER_PHASE0_FORCE=1 to force).
-Last full report follows so the gate numbers stay in this cycle's report file:
+autopilot phase0 @ 2026-12-07T14:21:22
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,236,038
+Assessor records available: 4,236,041
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,556  .../Accela_base_map_pro/MapServer/0
@@ -14,7 +11,7 @@ Assessor feeds present (Hampton Roads):
   Hampton               703  .../CZM_Hampton_Data/FeatureServer/44
   Hampton            51,800  .../VA_Parcels/FeatureServer/0
   Newport News       54,441  .../Parcel/MapServer/0
-  Norfolk            81,300  .../data.norfolk.gov/resource/ere7-kake.json
+  Norfolk            81,302  .../data.norfolk.gov/resource/ere7-kake.json
   Norfolk            74,284  .../data.norfolk.gov/resource/qva7-tzrf.json
   Norfolk            10,295  .../data.norfolk.gov/resource/ykcq-76im.json
   Portsmouth         36,464  .../Parcels/FeatureServer/3
@@ -30,10 +27,10 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 37 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,293,231
-parcels normalized:        3,293,231
+muni records scanned:      3,293,234
+parcels normalized:        3,293,234
 multifamily (>= 10 units): 7,998
-written to properties_8r:  3,293,231
+written to properties_8r:  3,293,234
 provisional (no-APN) ids:  1,164
 units derived from address points: 1,350  (skipped non-residential: 11,960)
 units bridged by geometry: 268  (Richmond 162, Atlanta 98, Hampton 2, Norfolk 2, Suffolk 2, Chesapeake 1, Raleigh 1)
@@ -86,7 +83,7 @@ Top use codes classified multifamily (wrong codes here = bad aliasing):
   Durham: (units only) x1
 
 Cities with parcels but NO multifamily found - their top use codes:
-  Nashville: RS10 x39086, R10 x31950, SP x19851, RS7.5 x18971, RS15 x16477, R6 x14293, RS20 x12129, R8 x11633
+  Nashville: RS10 x39175, R10 x31952, SP x19851, RS7.5 x18971, RS15 x16477, R6 x14293, RS20 x12129, R8 x11633
 
 Why rows qualified as multifamily (suspicious bucket = code w/ small units):
   Richmond: units>=10: 672
@@ -121,7 +118,7 @@ Attribute keys with NO mapping yet (add aliases in core/phase0.py):
   Portsmouth: PREV_INST_, VGIN_QPID, LOCALITY, COMBLDFACT, COMPHDPRC1, COMFNDPRC2, COMECDPRC3, FRONT, LOC_ZIP, OWNER_ST_N, MP, ACRES_A, LOT_SEQ_A, ACPRICE_A, DEPR1_A, DEPR2_A, DEPR3_A, TOTVAL_A, ACRES_B, LOT_SEQ_B, ACPRICE_B, DEPR1_B, DEPR2_B, DEPR3_B
   Virginia Beach: CRNT_OWNER, OWNER_MAIL_ZIP, OWNER_MAIL_STATE, OWNER_MAIL_ADRS, OWNER_MAIL_CITY, PAR_GPIN, geodb_oid, SUBDIVISION, INSTRUMENT, STR_DIR
   Durham: FEATURE_KEY, PARCEL_TYPE, PARCEL_PK, AUT_SNAPSHOT_DATE, PIN_EXT, PIN_MAP, PIN_BLOCK, PIN_LOT, PROPERTY_DESCR, LOCATION_ADDR, SPEC_DIST, SPEC_DIST_PCNT, TOWNSHIP, CALCULATED_ACRES, DEEDED_ACRES, PROPERTY_OWNER, OWNER_MAIL_1, PHYADDR_LOCID, PHYADDR_STR_NUM, PHYADDR_STR, PHYADDR_STATE, VALUE_APPROACH, DEED_DATE, DEED_PATH
-  Nashville: FEATURETYPE, STANPAR, OwnDate, OwnInstr, PropHouse, PropState, LegalDesc, PropInstr, PropDate, Front, Side, Council, Tract, OwnState, OwnCountry, PropStreet, PropCity, PropZip, OwnAddr1, OwnCity, OwnZip, IsRegular, TaxDist, LandAppr
+  Nashville: FEATURETYPE, STANPAR, OwnDate, OwnInstr, PropHouse, PropState, LegalDesc, PropInstr, PropDate, Front, Side, Council, Tract, OwnState, OwnCountry, PropCity, PropZip, PropStreet, OwnAddr1, OwnCity, OwnZip, IsRegular, TaxDist, LandAppr
   Chesapeake: VGIN_QPID, LOCALITY
 
 P0-1 GATE PASSED.
