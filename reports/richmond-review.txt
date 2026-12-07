@@ -1,7 +1,7 @@
-autopilot richmondreview @ 2026-12-07T07:55:10
+autopilot richmondreview @ 2026-12-07T08:20:10
 
 ================================================================
-RICHMOND REVIEW  @ 2026-12-07T07:55:14
+RICHMOND REVIEW  @ 2026-12-07T08:20:13
 ================================================================
 
 -- 1. Backbone properties (properties_8r) --
