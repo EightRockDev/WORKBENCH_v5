@@ -1,6 +1,6 @@
-autopilot pull @ 2026-12-08T22:16:06
+autopilot pull @ 2026-12-09T00:16:07
 
-WORKBENCH muni-data ETL — 2026-12-08
+WORKBENCH muni-data ETL — 2026-12-09
   discovered feeds loaded from data/feeds_extra.json: 24
     + Riverside: https://services.arcgis.com/S0bgWxbY97XvuH2I/arcgis/rest/services/Vision_Plan_260727_WFL1/FeatureServer/26
     + Riverside: https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Vision_Plan_Transfer_WFL1/FeatureServer/3
@@ -26,6 +26,7 @@ WORKBENCH muni-data ETL — 2026-12-08
     + Richmond: https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Parcels_Richmond_Virginia/FeatureServer/0
     + Virginia Beach: https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/CAD_Basemap/FeatureServer/11
     + Virginia Beach: https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/CAD_Basemap/FeatureServer/13
+  [fresh] Raleigh/assessor+sales: pulled within 3 days - keeping 440,083 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor+sales                  440083 records
   [fresh] Raleigh/permits: pulled within 3 days - keeping 185,367 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/permits                         185367 records
