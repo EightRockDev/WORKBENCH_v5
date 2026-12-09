@@ -1,6 +1,6 @@
-autopilot alerts @ 2026-12-08T23:15:46
+autopilot alerts @ 2026-12-09T00:56:05
 
-alert sweep, NEW this cycle: 2 multifamily, 1 unit-count moves, 0 ownership changes
+alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
 OPEN alerts (carried forward): 4702 - new_mf 4693, units_jump 9
   showing the 25 most recent of 4702
   [new_mf] New multifamily on the backbone: 2000 ASTRAL WAY  (24 units · Raleigh)
