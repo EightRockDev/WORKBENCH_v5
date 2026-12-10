@@ -1,6 +1,6 @@
-autopilot alerts @ 2026-12-10T00:08:45
+autopilot alerts @ 2026-12-10T01:22:03
 
-alert sweep, NEW this cycle: 1 multifamily, 1 unit-count moves, 0 ownership changes
+alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
 OPEN alerts (carried forward): 4704 - new_mf 4694, units_jump 10
   showing the 25 most recent of 4704
   [units_jump] Unit count moved: 2330 DELOWE DR  (43 -> 64 units · Atlanta)
