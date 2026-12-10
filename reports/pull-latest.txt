@@ -1,6 +1,6 @@
-autopilot pull @ 2026-12-09T23:15:31
+autopilot pull @ 2026-12-10T01:16:17
 
-WORKBENCH muni-data ETL — 2026-12-09
+WORKBENCH muni-data ETL — 2026-12-10
   discovered feeds loaded from data/feeds_extra.json: 24
     + Riverside: https://services.arcgis.com/S0bgWxbY97XvuH2I/arcgis/rest/services/Vision_Plan_260727_WFL1/FeatureServer/26
     + Riverside: https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Vision_Plan_Transfer_WFL1/FeatureServer/3
@@ -39,6 +39,7 @@ WORKBENCH muni-data ETL — 2026-12-09
   [OK] Winston-Salem/assessor+sales            167854 records
   [fresh] Atlanta/assessor: pulled within 3 days - keeping 171,175 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        171175 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 373,878 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        373878 records
   [fresh] Nashville/assessor+sales: pulled within 3 days - keeping 288,089 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/assessor+sales                288089 records
@@ -78,7 +79,9 @@ WORKBENCH muni-data ETL — 2026-12-09
   [OK] Portsmouth/assessor                      36241 records
   [fresh] Portsmouth/assessor: pulled within 3 days - keeping 36,615 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Portsmouth/assessor                      36615 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,823 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Suffolk/assessor                          5823 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,775 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Suffolk/assessor                          5775 records
   [fresh] Norfolk/assessor: pulled within 3 days - keeping 10,295 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/assessor                         10295 records
