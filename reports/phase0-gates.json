@@ -2,14 +2,14 @@
   "coverage": 1.0,
   "p0_1_passed": true,
   "comp_overlap": 0.47984438984439,
-  "rent_delta": 0.2729265067697049,
-  "rent_delta_signed": 0.17321419533117574,
-  "rent_pairs": 623,
+  "rent_delta": 0.27321673513432637,
+  "rent_delta_signed": 0.17364123497636283,
+  "rent_pairs": 622,
   "match_rate": 0.9692780337941628,
   "covered_match_rate": 0.966996699669967,
   "comp_subjects": 185,
   "crosswalk_rows": 631,
   "p0_2_passed": false,
-  "rents_stamped": 7998,
+  "rents_stamped": 7995,
   "rents_from_listings": 3
 }
