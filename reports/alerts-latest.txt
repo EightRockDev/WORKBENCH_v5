@@ -1,8 +1,10 @@
-autopilot alerts @ 2026-12-09T22:05:15
+autopilot alerts @ 2026-12-10T00:08:45
 
-alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
-OPEN alerts (carried forward): 4702 - new_mf 4693, units_jump 9
-  showing the 25 most recent of 4702
+alert sweep, NEW this cycle: 1 multifamily, 1 unit-count moves, 0 ownership changes
+OPEN alerts (carried forward): 4704 - new_mf 4694, units_jump 10
+  showing the 25 most recent of 4704
+  [units_jump] Unit count moved: 2330 DELOWE DR  (43 -> 64 units · Atlanta)
+  [new_mf] New multifamily on the backbone: 4905 JONESBORO RD  (403 units · Atlanta)
   [new_mf] New multifamily on the backbone: 2000 ASTRAL WAY  (24 units · Raleigh)
   [new_mf] New multifamily on the backbone: 7001 PASEO PL  (109 units · Raleigh)
   [units_jump] Unit count moved: 524 BIG SPRING RD  (194 -> 206 units · Raleigh)
@@ -26,5 +28,3 @@ OPEN alerts (carried forward): 4702 - new_mf 4693, units_jump 9
   [new_mf] New multifamily on the backbone: 8R-51800-b88814f8041c  (? units · Suffolk)
   [new_mf] New multifamily on the backbone: 8R-51800-92eafb7a6cd3  (? units · Suffolk)
   [new_mf] New multifamily on the backbone: 8R-51800-85b1470f2004  (? units · Suffolk)
-  [new_mf] New multifamily on the backbone: 8R-51800-5df3f4d58456  (? units · Suffolk)
-  [new_mf] New multifamily on the backbone: 8R-51800-d3db3c62dbb4  (? units · Suffolk)
