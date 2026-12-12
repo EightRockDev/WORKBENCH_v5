@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-12T15:18:42
+autopilot pull @ 2026-12-12T18:15:12
 
 WORKBENCH muni-data ETL — 2026-12-12
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -26,7 +26,9 @@ WORKBENCH muni-data ETL — 2026-12-12
     + Norfolk: https://data.norfolk.gov/resource/ere7-kake.json
     + Richmond: https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0
     + Richmond: https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Parcels_Richmond_Virginia/FeatureServer/0
+  [fresh] Raleigh/assessor+sales: pulled within 3 days - keeping 440,083 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor+sales                  440083 records
+  [fresh] Raleigh/permits: pulled within 3 days - keeping 185,473 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/permits                         185473 records
   [fresh] Greensboro/assessor: pulled within 3 days - keeping 223,537 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Greensboro/assessor                     223537 records
@@ -39,15 +41,42 @@ WORKBENCH muni-data ETL — 2026-12-12
   [OK] Atlanta/assessor                        171175 records
   [fresh] Atlanta/assessor: pulled within 3 days - keeping 373,878 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        373878 records
+  [fresh] Nashville/assessor+sales: pulled within 3 days - keeping 288,118 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/assessor+sales                288118 records
+  [fresh] Nashville/permits: pulled within 3 days - keeping 29,521 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/permits                        29521 records
+  [fresh] Norfolk/assessor+sales: pulled within 3 days - keeping 74,278 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/assessor+sales                   74278 records
+  [fresh] Norfolk/permits: pulled within 3 days - keeping 130,010 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/permits                         130010 records
+  [fresh] Virginia Beach/permits: pulled within 3 days - keeping 113,896 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Virginia Beach/permits                  113896 records
+  [fresh] Newport News/assessor+sales: pulled within 3 days - keeping 54,441 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Newport News/assessor+sales              54441 records
+  [fresh] Chesapeake/assessor: pulled within 3 days - keeping 92,870 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Chesapeake/assessor                      92870 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 244 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           244 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 224 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           224 records
+  [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,363 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61363 records
-
-!! step killed after 3600s (ER_AUTOPILOT_STEP_TIMEOUT / _DISCOVER_TIMEOUT) - a hung step must never wedge the cycle
+  [OK] Raleigh/assessor                         38000 records
+  [OK] Virginia Beach/assessor                 219143 records
+  [OK] Virginia Beach/assessor                 135362 records
+  [OK] Chesapeake/assessor                     110557 records
+  [OK] Chesapeake/assessor                     116694 records
+  [OK] Chesapeake/assessor                      92557 records
+  [OK] Hampton/assessor                         51800 records
+  [OK] Hampton/assessor                           703 records
+  [OK] Portsmouth/assessor                      36464 records
+  [OK] Portsmouth/assessor                      36241 records
+  [OK] Portsmouth/assessor                      36615 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,823 rows (ER_MUNI_FORCE=1 to re-pull)
+  [OK] Suffolk/assessor                          5823 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,775 rows (ER_MUNI_FORCE=1 to re-pull)
+  [OK] Suffolk/assessor                          5775 records
+  [OK] Norfolk/assessor                         10295 records
+  [OK] Norfolk/assessor                         81307 records
+  [OK] Richmond/assessor                        76879 records
+  [OK] Richmond/assessor                         6570 records
