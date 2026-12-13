@@ -1,7 +1,6 @@
-autopilot alerts @ 2026-12-12T17:10:55
+autopilot alerts @ 2026-12-12T19:33:33
 
-alert sweep, NEW this cycle: 2 multifamily, 0 unit-count moves, 0 ownership changes
-  closed 1 stale alert(s) whose property no longer qualifies as multifamily
+alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
 OPEN alerts (carried forward): 4705 - new_mf 4695, units_jump 10
   showing the 25 most recent of 4705
   [new_mf] New multifamily on the backbone: 8R-51760-f62b66ba3e5a  (72 units · Richmond)
