@@ -1,5 +1,5 @@
-autopilot publicdata @ 2026-12-12T18:44:56
+autopilot publicdata @ 2026-12-12T20:29:00
 
 ETL db: C:\WORKBENCH_V5\data\hampton_roads.db
-  [hmda] wrote 323 originations, 198 lender-summary rows
+  [hmda] fresh (pulled within 30 days) - skipping
   [hud_fmr] fresh - skipping (already pulled live with token)
