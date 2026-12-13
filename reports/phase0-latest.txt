@@ -1,17 +1,17 @@
-autopilot phase0 @ 2026-12-12T16:43:35
+autopilot phase0 @ 2026-12-12T19:01:51
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,236,205
+Assessor records available: 4,213,055
 
 Assessor feeds present (Hampton Roads):
-  Chesapeake        110,556  .../Accela_base_map_pro/MapServer/0
-  Chesapeake        116,693  .../Address_Points/MapServer/0
+  Chesapeake        110,557  .../Accela_base_map_pro/MapServer/0
+  Chesapeake        116,694  .../Address_Points/MapServer/0
   Chesapeake         92,870  .../OpenData/MapServer/15
   Chesapeake         92,557  .../VA_Parcels/FeatureServer/0
   Hampton               703  .../CZM_Hampton_Data/FeatureServer/44
   Hampton            51,800  .../VA_Parcels/FeatureServer/0
   Newport News       54,441  .../Parcel/MapServer/0
-  Norfolk            81,302  .../data.norfolk.gov/resource/ere7-kake.json
+  Norfolk            81,307  .../data.norfolk.gov/resource/ere7-kake.json
   Norfolk            74,278  .../data.norfolk.gov/resource/qva7-tzrf.json
   Norfolk            10,295  .../data.norfolk.gov/resource/ykcq-76im.json
   Portsmouth         36,464  .../Parcels/FeatureServer/3
@@ -27,28 +27,28 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 38 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,293,398
-parcels normalized:        3,293,398
+muni records scanned:      3,270,248
+parcels normalized:        3,270,248
 multifamily (>= 10 units): 8,003
-written to properties_8r:  3,293,398
-provisional (no-APN) ids:  1,160
-units derived from address points: 1,351  (skipped non-residential: 11,959)
+written to properties_8r:  3,270,248
+provisional (no-APN) ids:  1,126
+units derived from address points: 1,352  (skipped non-residential: 11,739)
 units bridged by geometry: 273  (Richmond 167, Atlanta 98, Hampton 2, Norfolk 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
 rent estimates stamped (HUD FMR blend): 8,000
 rents from scraped listings: 3
 unusable (no parcel/latlng): 0
-pruned from backbone (known < 10 units): 741,208  (full roll kept in parcel_index)
+pruned from backbone (known < 10 units): 741,209  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
 Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,645, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 271, Norfolk 164, Hampton 72, Suffolk 52, Portsmouth 45, Winston-Salem 2, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
-  unit-bearing parcels   : 747,893
-  candidate parcels      : 1,037,846
+  unit-bearing parcels   : 747,894
+  candidate parcels      : 1,037,351
   merged                 : 116
-  rejected (too far)     : 593,548
-  rejected (same id form): 153,158
+  rejected (too far)     : 593,547
+  rejected (same id form): 153,160
   rejected (not mutual)  : 656
   rejected (ambiguous)   : 415
   merged by address      : 157
@@ -57,10 +57,10 @@ Geometry unit bridge (counts carried across parcel-id schemes):
   Atlanta          sources 321,741  targets  67,156  merged    77   refused: far 253,416 / same-id 67,203 / not-mutual 650 / ambiguous 395   by-address 21 (shared 703, coords 16)
   Richmond         sources   5,023  targets  72,129  merged    31   refused: far 577 / same-id 4,395 / not-mutual 5 / ambiguous 15   by-address 136 (shared 3, coords 1)
   Hampton          sources     210  targets  51,333  merged     2   refused: far 26 / same-id 182 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
-  Norfolk          sources     402  targets  67,017  merged     2   refused: far 124 / same-id 276 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
+  Norfolk          sources     403  targets  67,016  merged     2   refused: far 123 / same-id 278 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Suffolk          sources     248  targets  49,405  merged     2   refused: far 162 / same-id 80 / not-mutual 0 / ambiguous 4   by-address 0 (shared 0, coords 0)
   Chesapeake       sources   2,050  targets  92,549  merged     1   refused: far 1,203 / same-id 846 / not-mutual 0 / ambiguous 0   by-address 0 (shared 12, coords 0)
-  Raleigh          sources 371,249  targets 131,967  merged     1   refused: far 298,856 / same-id 72,390 / not-mutual 1 / ambiguous 1   by-address 0 (shared 105, coords 156)
+  Raleigh          sources 371,249  targets 131,473  merged     1   refused: far 298,856 / same-id 72,390 / not-mutual 1 / ambiguous 1   by-address 0 (shared 105, coords 156)
   Durham           sources       4  targets 129,681  merged     0   refused: far 0 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Newport News     sources  46,673  targets   7,671  merged     0   refused: far 39,019 / same-id 7,654 / not-mutual 0 / ambiguous 0   by-address 0 (shared 7, coords 0)
   Portsmouth       sources       7  targets  37,544  merged     0   refused: far 3 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
