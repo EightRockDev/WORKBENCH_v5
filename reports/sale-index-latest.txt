@@ -1,3 +1,3 @@
-autopilot saleindex @ 2026-12-13T00:30:12
+autopilot saleindex @ 2026-12-13T02:26:55
 
-[saleindex] scanned 5,223,138 muni rows -> 2,819,122 sale records indexed (stamp 5223138:305677855:2026-12-13T00:27:25:v3)
+[saleindex] scanned 5,223,138 muni rows -> 2,819,122 sale records indexed (stamp 5223138:306077855:2026-12-13T02:23:46:v3)
