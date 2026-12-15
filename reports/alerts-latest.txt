@@ -1,8 +1,12 @@
-autopilot alerts @ 2026-12-15T15:21:42
+autopilot alerts @ 2026-12-15T17:58:23
 
-alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
-OPEN alerts (carried forward): 4708 - new_mf 4696, units_jump 12
-  showing the 25 most recent of 4708
+alert sweep, NEW this cycle: 0 multifamily, 3 unit-count moves, 0 ownership changes
+  closed 2 stale alert(s) whose property no longer qualifies as multifamily
+OPEN alerts (carried forward): 4709 - new_mf 4694, units_jump 15
+  showing the 25 most recent of 4709
+  [units_jump] Unit count moved: 3208 HIGH HOUSE RD  (348 -> 443 units · Raleigh)
+  [units_jump] Unit count moved: 1000 HAMMELL DR  (856 -> 916 units · Raleigh)
+  [units_jump] Unit count moved: 2910 CAPITAL BLVD  (90 -> 145 units · Raleigh)
   [new_mf] New multifamily on the backbone: 8R-37067-b52ec4f8a8cb  (10 units · Winston-Salem)
   [units_jump] Unit count moved: 8R-37067-79420e34b9a6  (40 -> 10 units · Winston-Salem)
   [units_jump] Unit count moved: 8R-37067-98134a533326  (73 -> 95 units · Winston-Salem)
@@ -25,6 +29,3 @@ OPEN alerts (carried forward): 4708 - new_mf 4696, units_jump 12
   [new_mf] New multifamily on the backbone: 8R-51800-c2fba8d6300b  (? units · Suffolk)
   [new_mf] New multifamily on the backbone: 8R-51800-a0a84f178975  (? units · Suffolk)
   [new_mf] New multifamily on the backbone: 8R-51800-199dd524e3ee  (? units · Suffolk)
-  [new_mf] New multifamily on the backbone: 8R-51800-76c01bc035b6  (? units · Suffolk)
-  [new_mf] New multifamily on the backbone: 8R-51800-ba5abefb5de1  (? units · Suffolk)
-  [new_mf] New multifamily on the backbone: 8R-51800-349d5956d552  (? units · Suffolk)
