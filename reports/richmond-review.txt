@@ -1,7 +1,7 @@
-autopilot richmondreview @ 2026-12-15T17:54:47
+autopilot richmondreview @ 2026-12-15T19:36:16
 
 ================================================================
-RICHMOND REVIEW  @ 2026-12-15T17:54:50
+RICHMOND REVIEW  @ 2026-12-15T19:36:19
 ================================================================
 
 -- 1. Backbone properties (properties_8r) --
@@ -14,8 +14,8 @@ Multifamily (units>=10): 672
 
 -- 2. Raw Richmond assessor rows on hand --
     76,976  2026-12-13T02:23:46  files:rva.gov/assessor-real-estate
-    76,879  2026-12-12T18:43:46  https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcel
-     6,570  2026-12-12T18:44:37  https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Pa
+    76,879  2026-12-15T18:50:16  https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcel
+     6,570  2026-12-15T18:51:13  https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Pa
      5,023  2026-12-12T16:30:06  https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Addresses/Fea
 
 -- 2b. Field mapping per source (spine-visible attributes) --
