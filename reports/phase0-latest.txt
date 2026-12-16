@@ -1,10 +1,7 @@
-autopilot phase0 @ 2026-12-15T20:18:16
-
-phase0: inputs unchanged since the last build - rebuild skipped (ER_PHASE0_FORCE=1 to force).
-Last full report follows so the gate numbers stay in this cycle's report file:
+autopilot phase0 @ 2026-12-15T21:36:37
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,236,238
+Assessor records available: 4,236,240
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,557  .../Accela_base_map_pro/MapServer/0
@@ -30,12 +27,12 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 38 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,293,431
-parcels normalized:        3,293,431
+muni records scanned:      3,293,433
+parcels normalized:        3,293,433
 multifamily (>= 10 units): 8,002
-written to properties_8r:  3,293,431
+written to properties_8r:  3,293,433
 provisional (no-APN) ids:  1,165
-units derived from address points: 1,361  (skipped non-residential: 11,960)
+units derived from address points: 1,361  (skipped non-residential: 11,961)
 units bridged by geometry: 274  (Richmond 167, Atlanta 98, Hampton 2, Norfolk 2, Suffolk 2, Chesapeake 1, Raleigh 1, Winston-Salem 1)
 coords backfilled by address (multifamily): 0
 rent estimates stamped (HUD FMR blend): 7,999
@@ -48,7 +45,7 @@ Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,643, Greensboro 
 
 Geometry unit bridge (counts carried across parcel-id schemes):
   unit-bearing parcels   : 747,963
-  candidate parcels      : 1,037,780
+  candidate parcels      : 1,037,781
   merged                 : 117
   rejected (too far)     : 593,695
   rejected (same id form): 153,079
@@ -65,7 +62,7 @@ Geometry unit bridge (counts carried across parcel-id schemes):
   Chesapeake       sources   2,050  targets  92,554  merged     1   refused: far 1,203 / same-id 846 / not-mutual 0 / ambiguous 0   by-address 0 (shared 12, coords 0)
   Raleigh          sources 371,282  targets 131,935  merged     1   refused: far 298,968 / same-id 72,311 / not-mutual 1 / ambiguous 1   by-address 0 (shared 103, coords 156)
   Winston-Salem    sources      11  targets 167,728  merged     1   refused: far 8 / same-id 1 / not-mutual 0 / ambiguous 1   by-address 0 (shared 0, coords 0)
-  Durham           sources       4  targets 129,682  merged     0   refused: far 0 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
+  Durham           sources       4  targets 129,683  merged     0   refused: far 0 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Newport News     sources  46,673  targets   7,671  merged     0   refused: far 39,019 / same-id 7,654 / not-mutual 0 / ambiguous 0   by-address 0 (shared 7, coords 0)
   Portsmouth       sources       7  targets  37,544  merged     0   refused: far 3 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Virginia Beach   sources     283  targets 163,655  merged     0   refused: far 159 / same-id 124 / not-mutual 0 / ambiguous 0   by-address 0 (shared 3, coords 0)
