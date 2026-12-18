@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-17T19:15:24
+autopilot pull @ 2026-12-17T20:14:59
 
 WORKBENCH muni-data ETL — 2026-12-17
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -83,7 +83,9 @@ WORKBENCH muni-data ETL — 2026-12-17
   [OK] Portsmouth/assessor                      36241 records
   [fresh] Portsmouth/assessor: pulled within 3 days - keeping 36,615 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Portsmouth/assessor                      36615 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,823 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Suffolk/assessor                          5823 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,775 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Suffolk/assessor                          5775 records
   [fresh] Norfolk/assessor: pulled within 3 days - keeping 10,295 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/assessor                         10295 records
