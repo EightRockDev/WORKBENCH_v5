@@ -1,9 +1,16 @@
-autopilot arcgissales @ 2026-12-19T16:16:29
+autopilot arcgissales @ 2026-12-19T17:18:01
 
-[sales:Virginia Beach] fresh (<7d) - skip
+[sales:Virginia Beach] 50186 sales rows to pull (where: Sale_Price > 0 AND Sales_Date >= DATE '2021-01-01')
+[sales:Virginia Beach] wrote 50186 rows (expected 50186)
 [sales:Norfolk] fresh (<3d) - skip
 [sales:Chesapeake] fresh (<30d) - skip
 [sales:Richmond-files] fresh (<5d) - skip
-[sales:Richmond-units] fresh (<7d) - skip
-[sales:Chicago] fresh (<7d) - skip
-[sales] done: 0 rows across 6 source(s)
+[units:Richmond] 55590 unit-address rows to roll up (where: UnitValue IS NOT NULL)
+[units:Richmond] resolved fields: lat=Latitude, lng=Longitude, pin=None, subaddress=ExtensionWithUnit, unit=UnitType, unit=UnitValue
+[units:Richmond] no PIN attribute - will assign parcels by point-in-polygon
+[units:Richmond] spatial join against 76985 parcel polygons (Parcels/FeatureServer/0)
+[units:Richmond] spatial join: 51634/51634 unit addresses landed in one of 76985 polygons
+[units:Richmond] wrote 5024 parcels (672 with >=10 units; 3819 non-dwelling rows skipped; geography 100% inside bbox)
+[sales:Chicago] sales (wvhk-k5uv) count failed: HTTP 503
+[sales:Chicago] every count query failed (see per-resource detail above; HTTP 403 = domain wants an app token - set ER_SOCRATA_APP_TOKEN, free at evergreen.data.socrata.com) - skip, no rows touched
+[sales] done: 55210 rows across 6 source(s)
