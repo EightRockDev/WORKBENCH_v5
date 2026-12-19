@@ -1,31 +1,31 @@
-autopilot alerts @ 2026-12-19T01:23:09
+autopilot alerts @ 2026-12-19T02:59:50
 
-alert sweep, NEW this cycle: 3517 multifamily, 0 unit-count moves, 0 ownership changes
-  closed 163 stale alert(s) whose property no longer qualifies as multifamily
-OPEN alerts (carried forward): 8065 - new_mf 8052, units_jump 13
-  showing the 25 most recent of 8065
+alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
+  closed 3514 stale alert(s) whose property no longer qualifies as multifamily
+OPEN alerts (carried forward): 4551 - new_mf 4538, units_jump 13
+  showing the 25 most recent of 4551
   [new_mf] New multifamily on the backbone: 8R-37067-dbf9b9ecbf09  (44 units · Winston-Salem)
   [new_mf] New multifamily on the backbone: 8R-37067-1c1ca3f4831b  (89 units · Winston-Salem)
   [new_mf] New multifamily on the backbone: 8R-37067-372dffee66da  (27 units · Winston-Salem)
-  [new_mf] New multifamily on the backbone: 8R-51650-ff8ac9f8df53  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-7fd37fea7875  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-8cfe78c82493  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-e1c30d9a28d3  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-97178ad941ff  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-0c36fa1bd6ae  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-be7575863e4b  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-39bad9bbc837  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-279256147d32  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-4ba57e347673  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-d10d75712e60  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-10681b845501  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-9078e2c58b42  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-45324df115a5  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-30652509ed31  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-cc224aa07f08  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-c211653d3a97  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-b3a72525a4bf  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-dbe03ffa867f  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-14f66c841923  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-879ad46b6de1  (? units · Hampton)
-  [new_mf] New multifamily on the backbone: 8R-51650-fcd55cdef58a  (? units · Hampton)
+  [new_mf] New multifamily on the backbone: 301 E 27TH STREET  (18 units · Norfolk)
+  [new_mf] New multifamily on the backbone: 4912 Falkirk Mews  (? units · Hampton)
+  [new_mf] New multifamily on the backbone: 4916 Falkirk Mews  (? units · Hampton)
+  [units_jump] Unit count moved: 3208 HIGH HOUSE RD  (348 -> 443 units · Raleigh)
+  [units_jump] Unit count moved: 1000 HAMMELL DR  (856 -> 916 units · Raleigh)
+  [units_jump] Unit count moved: 2910 CAPITAL BLVD  (90 -> 145 units · Raleigh)
+  [new_mf] New multifamily on the backbone: 8R-37067-b52ec4f8a8cb  (10 units · Winston-Salem)
+  [new_mf] New multifamily on the backbone: 8R-51760-f62b66ba3e5a  (72 units · Richmond)
+  [new_mf] New multifamily on the backbone: 550 SOUTHERN SAGE LOOP  (280 units · Raleigh)
+  [units_jump] Unit count moved: 2330 DELOWE DR  (43 -> 64 units · Atlanta)
+  [new_mf] New multifamily on the backbone: 4905 JONESBORO RD  (403 units · Atlanta)
+  [new_mf] New multifamily on the backbone: 2000 ASTRAL WAY  (24 units · Raleigh)
+  [new_mf] New multifamily on the backbone: 7001 PASEO PL  (109 units · Raleigh)
+  [units_jump] Unit count moved: 524 BIG SPRING RD  (194 -> 206 units · Raleigh)
+  [new_mf] New multifamily on the backbone: 4905 DEAH WAY  (22 units · Raleigh)
+  [units_jump] Unit count moved: 1104 AVONDALE AVE SE  (291 -> 63 units · Atlanta)
+  [new_mf] New multifamily on the backbone: 0 LESTER AVE SE  (228 units · Atlanta)
+  [new_mf] New multifamily on the backbone: 600 PONY CLUB CIR  (24 units · Raleigh)
+  [units_jump] Unit count moved: 900 PONY CLUB CIR  (120 -> 96 units · Raleigh)
+  [new_mf] New multifamily on the backbone: 1104 AVONDALE AVE SE  (291 units · Atlanta)
+  [new_mf] New multifamily on the backbone: 8R-51800-9de5a8f22802  (47 units · Suffolk)
+  [new_mf] New multifamily on the backbone: 8R-51800-a0a84f178975  (? units · Suffolk)
