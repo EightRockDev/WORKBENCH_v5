@@ -1,15 +1,15 @@
 {
   "coverage": 1.0,
   "p0_1_passed": true,
-  "comp_overlap": 0.2847829647829648,
-  "rent_delta": 0.28810212447850436,
-  "rent_delta_signed": 0.1898198193725721,
-  "rent_pairs": 348,
-  "match_rate": 0.9769585253456221,
-  "covered_match_rate": 0.9752475247524752,
+  "comp_overlap": 0.47984438984439,
+  "rent_delta": 0.27795217135360367,
+  "rent_delta_signed": 0.18453248757632965,
+  "rent_pairs": 444,
+  "match_rate": 0.9692780337941628,
+  "covered_match_rate": 0.966996699669967,
   "comp_subjects": 185,
-  "crosswalk_rows": 636,
+  "crosswalk_rows": 631,
   "p0_2_passed": false,
-  "rents_stamped": 11236,
-  "rents_from_listings": 3
+  "rents_stamped": 7847,
+  "rents_from_listings": 2
 }
