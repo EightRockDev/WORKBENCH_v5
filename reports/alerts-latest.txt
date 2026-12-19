@@ -1,6 +1,6 @@
-autopilot alerts @ 2026-12-18T20:43:29
+autopilot alerts @ 2026-12-18T21:21:17
 
-alert sweep, NEW this cycle: 1 multifamily, 0 unit-count moves, 0 ownership changes
+alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
 OPEN alerts (carried forward): 4711 - new_mf 4696, units_jump 15
   showing the 25 most recent of 4711
   [new_mf] New multifamily on the backbone: 301 E 27TH STREET  (18 units · Norfolk)
