@@ -1,4 +1,4 @@
-autopilot rentbias @ 2026-12-21T04:29:28
+autopilot rentbias @ 2026-12-21T05:29:32
 
 ================================================================
 RENT BIAS — observed market rent vs the HUD FMR blend
