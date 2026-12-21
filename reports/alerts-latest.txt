@@ -1,8 +1,9 @@
-autopilot alerts @ 2026-12-21T13:18:24
+autopilot alerts @ 2026-12-21T14:54:02
 
 alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
-OPEN alerts (carried forward): 4590 - new_mf 4578, units_jump 12
-  showing the 25 most recent of 4590
+  closed 1 stale alert(s) whose property no longer qualifies as multifamily
+OPEN alerts (carried forward): 4589 - new_mf 4577, units_jump 12
+  showing the 25 most recent of 4589
   [new_mf] New multifamily on the backbone: 8R-51710-ac840cdea1c6  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-f2900228b70e  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-c3ce32bfc218  (? units · Norfolk)
