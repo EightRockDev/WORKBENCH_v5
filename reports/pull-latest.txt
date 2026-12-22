@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-21T17:13:43
+autopilot pull @ 2026-12-21T19:13:59
 
 WORKBENCH muni-data ETL — 2026-12-21
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -26,7 +26,9 @@ WORKBENCH muni-data ETL — 2026-12-21
     + Norfolk: https://data.norfolk.gov/resource/ere7-kake.json
     + Richmond: https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer/0
     + Richmond: https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Parcels_Richmond_Virginia/FeatureServer/0
+  [fresh] Raleigh/assessor+sales: pulled within 3 days - keeping 440,412 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor+sales                  440412 records
+  [fresh] Raleigh/permits: pulled within 3 days - keeping 185,583 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/permits                         185583 records
   [fresh] Greensboro/assessor: pulled within 3 days - keeping 223,537 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Greensboro/assessor                     223537 records
@@ -39,15 +41,25 @@ WORKBENCH muni-data ETL — 2026-12-21
   [OK] Atlanta/assessor                        171175 records
   [fresh] Atlanta/assessor: pulled within 3 days - keeping 373,878 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        373878 records
+  [fresh] Nashville/assessor+sales: pulled within 3 days - keeping 288,278 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/assessor+sales                288278 records
+  [fresh] Nashville/permits: pulled within 3 days - keeping 29,456 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/permits                        29456 records
+  [fresh] Norfolk/assessor+sales: pulled within 3 days - keeping 74,257 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/assessor+sales                   74257 records
+  [fresh] Norfolk/permits: pulled within 3 days - keeping 130,276 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/permits                         130276 records
+  [fresh] Virginia Beach/permits: pulled within 3 days - keeping 115,072 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Virginia Beach/permits                  115072 records
+  [fresh] Newport News/assessor+sales: pulled within 3 days - keeping 54,441 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Newport News/assessor+sales              54441 records
+  [fresh] Chesapeake/assessor: pulled within 3 days - keeping 92,970 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Chesapeake/assessor                      92970 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 244 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           244 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 224 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           224 records
+  [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,363 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61363 records
   [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,157 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61157 records
@@ -63,6 +75,7 @@ WORKBENCH muni-data ETL — 2026-12-21
   [OK] Chesapeake/assessor                      92557 records
   [fresh] Hampton/assessor: pulled within 3 days - keeping 51,800 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Hampton/assessor                         51800 records
+  [fresh] Hampton/assessor: pulled within 3 days - keeping 703 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Hampton/assessor                           703 records
   [fresh] Portsmouth/assessor: pulled within 3 days - keeping 36,464 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Portsmouth/assessor                      36464 records
