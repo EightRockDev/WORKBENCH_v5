@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-22T02:14:47
+autopilot pull @ 2026-12-22T04:14:48
 
 WORKBENCH muni-data ETL — 2026-12-22
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -39,6 +39,7 @@ WORKBENCH muni-data ETL — 2026-12-22
   [OK] Winston-Salem/assessor+sales            168026 records
   [fresh] Atlanta/assessor: pulled within 3 days - keeping 171,175 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        171175 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 373,878 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        373878 records
   [fresh] Nashville/assessor+sales: pulled within 3 days - keeping 288,278 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/assessor+sales                288278 records
