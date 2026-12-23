@@ -1,26 +1,18 @@
-autopilot alerts @ 2026-12-22T23:19:55
+autopilot alerts @ 2026-12-23T01:25:26
 
 alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
-OPEN alerts (carried forward): 4589 - new_mf 4577, units_jump 12
-  showing the 25 most recent of 4589
+  closed 28 stale alert(s) whose property no longer qualifies as multifamily
+OPEN alerts (carried forward): 4561 - new_mf 4549, units_jump 12
+  showing the 25 most recent of 4561
   [new_mf] New multifamily on the backbone: 8R-51710-ac840cdea1c6  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-f2900228b70e  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-c3ce32bfc218  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-a37ffa3be543  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-c9bed303eba8  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-6adfae026786  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-04386575f01f  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-6abac9ea002d  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-b658b327e123  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 1205 LEAD STREET  (27 units · Norfolk)
   [new_mf] New multifamily on the backbone: 728 W LITTLE CREEK ROAD  (13 units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-54bfbab583fa  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 726 VOSS STREET  (19 units · Norfolk)
   [new_mf] New multifamily on the backbone: 7049 SEWELLS POINT ROAD  (21 units · Norfolk)
   [new_mf] New multifamily on the backbone: 301 E 27TH STREET  (18 units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-8f0f6882da77  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-8a7c83544869  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51710-b96a853fe03a  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-5417279cb0ee  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-36f58ba36966  (? units · Norfolk)
   [new_mf] New multifamily on the backbone: 8R-51710-42706a2a6094  (? units · Norfolk)
@@ -28,3 +20,12 @@ OPEN alerts (carried forward): 4589 - new_mf 4577, units_jump 12
   [new_mf] New multifamily on the backbone: 123 W CHARLOTTE STREET  (11 units · Norfolk)
   [new_mf] New multifamily on the backbone: 5819 FRAMENT AVENUE  (24 units · Norfolk)
   [new_mf] New multifamily on the backbone: 198 Bank St  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: NO ADDRESS  (12 units · Norfolk)
+  [new_mf] New multifamily on the backbone: NO ADDRESS  (16 units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-a86986bedb57  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-45ac3c32b10a  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-d01f7759c035  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-c3edcac4b29f  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-2ddb0370196d  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-ecf2954db961  (? units · Norfolk)
+  [new_mf] New multifamily on the backbone: 8R-51710-e0d49c9c2574  (? units · Norfolk)
