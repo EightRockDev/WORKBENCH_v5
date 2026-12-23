@@ -1,4 +1,4 @@
-autopilot phase0 @ 2026-12-23T07:16:52
+autopilot phase0 @ 2026-12-23T08:16:31
 
 phase0: inputs unchanged since the last build - rebuild skipped (ER_PHASE0_FORCE=1 to force).
 Last full report follows so the gate numbers stay in this cycle's report file:
