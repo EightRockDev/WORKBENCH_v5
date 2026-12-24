@@ -1,7 +1,7 @@
-autopilot phase0 @ 2026-12-24T00:44:43
+autopilot phase0 @ 2026-12-24T02:33:29
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,961,867
+Assessor records available: 4,307,343
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,564  .../Accela_base_map_pro/MapServer/0
@@ -9,7 +9,6 @@ Assessor feeds present (Hampton Roads):
   Chesapeake         92,970  .../OpenData/MapServer/15
   Chesapeake         92,557  .../VA_Parcels/FeatureServer/0
   Hampton             3,000  .../ElevationCertificatesNAVD88/MapServer/1
-  Hampton           654,524  .../HRGeo_Parcels_Public/MapServer/0
   Hampton               703  .../CZM_Hampton_Data/FeatureServer/44
   Hampton            51,800  .../VA_Parcels/FeatureServer/0
   Newport News       54,441  .../Parcel/MapServer/0
@@ -27,40 +26,40 @@ Assessor feeds present (Hampton Roads):
   Virginia Beach    135,362  .../CAD_Basemap/FeatureServer/13
 
 Building the Eight Rock property backbone (properties_8r)...
-  [rent-signal] listings ingest: 39 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
+  [rent-signal] listings ingest: 39 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 2 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      4,019,060
-parcels normalized:        4,019,060
-multifamily (>= 10 units): 13,744
-written to properties_8r:  4,019,060
-provisional (no-APN) ids:  1,290
-units derived from address points: 3,350  (skipped non-residential: 17,107)
-units bridged by geometry: 502  (Norfolk 193, Richmond 165, Atlanta 98, Hampton 42, Suffolk 2, Chesapeake 1, Raleigh 1)
+muni records scanned:      3,364,536
+parcels normalized:        3,364,536
+multifamily (>= 10 units): 7,889
+written to properties_8r:  3,364,536
+provisional (no-APN) ids:  1,164
+units derived from address points: 1,366  (skipped non-residential: 12,000)
+units bridged by geometry: 462  (Norfolk 193, Richmond 165, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
-rent estimates stamped (HUD FMR blend): 11,254
-rents from scraped listings: 3
+rent estimates stamped (HUD FMR blend): 7,885
+rents from scraped listings: 2
 unusable (no parcel/latlng): 0
-pruned from backbone (known < 10 units): 743,328  (full roll kept in parcel_index)
+pruned from backbone (known < 10 units): 741,347  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
-Multifamily by city: Hampton 5,795, Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 271, Norfolk 183, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
+Multifamily by city: Atlanta 1,991, Chesapeake 1,848, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 284, Newport News 260, Norfolk 145, Hampton 74, Suffolk 38, Portsmouth 30, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
-  unit-bearing parcels   : 750,018
-  candidate parcels      : 1,695,715
-  merged                 : 347
-  rejected (too far)     : 595,424
-  rejected (same id form): 153,072
-  rejected (not mutual)  : 659
-  rejected (ambiguous)   : 516
+  unit-bearing parcels   : 748,034
+  candidate parcels      : 1,107,055
+  merged                 : 307
+  rejected (too far)     : 593,710
+  rejected (same id form): 152,852
+  rejected (not mutual)  : 656
+  rejected (ambiguous)   : 509
   merged by address      : 155
   addr rejected (shared) : 830
   addr rejected (coords) : 173
   Norfolk          sources     409  targets 134,282  merged   193   refused: far 119 / same-id 3 / not-mutual 0 / ambiguous 94   by-address 0 (shared 0, coords 0)
   Atlanta          sources 321,781  targets  67,116  merged    77   refused: far 253,472 / same-id 67,187 / not-mutual 650 / ambiguous 395   by-address 21 (shared 702, coords 16)
-  Hampton          sources   2,197  targets 641,493  merged    42   refused: far 1,745 / same-id 400 / not-mutual 3 / ambiguous 7   by-address 0 (shared 0, coords 0)
   Richmond         sources   5,024  targets  72,130  merged    31   refused: far 578 / same-id 4,395 / not-mutual 5 / ambiguous 15   by-address 134 (shared 4, coords 1)
+  Hampton          sources     213  targets  52,833  merged     2   refused: far 31 / same-id 180 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Suffolk          sources     248  targets  49,405  merged     2   refused: far 162 / same-id 80 / not-mutual 0 / ambiguous 4   by-address 0 (shared 0, coords 0)
   Chesapeake       sources   2,051  targets  92,618  merged     1   refused: far 1,203 / same-id 847 / not-mutual 0 / ambiguous 0   by-address 0 (shared 12, coords 0)
   Raleigh          sources 371,335  targets 132,208  merged     1   refused: far 298,958 / same-id 72,374 / not-mutual 1 / ambiguous 1   by-address 0 (shared 102, coords 156)
@@ -72,17 +71,17 @@ Geometry unit bridge (counts carried across parcel-id schemes):
 
 Top use codes classified multifamily (wrong codes here = bad aliasing):
   Richmond: R-48 Multi Family x165, B-4 Central Business x65, R-53 Multi Family x59, R-6 Single Family Attached x52, B-5 Central Business x51
-  Norfolk: Apartment x83, (units only) x73, Single Family - Detached x9, Commercial x7, Non-Taxable x4
+  Norfolk: Apartment x82, (units only) x45, Commercial x6, Single Family - Detached x4, Fourplex x2
   Greensboro: MULTI-FAMILY<4 x734, MULTI-FAMILY5> x166
-  Suffolk: (units only) x49, R5 Multi-Family Residential x2, Residential x1
-  Hampton: R7 x2487, Multi-Family Residential x2090, R5 Multi-Family Residential x1143, (units only) x74, Residential x1
+  Suffolk: (units only) x35, R5 Multi-Family Residential x2, Residential x1
+  Hampton: (units only) x67, Residential x3, R7 x2, R5 Multi-Family Residential x2
   Atlanta: C3 x809, C4 x644, C5 x278, C1 x62, E1 x54
-  Chesapeake: Apartments x614, 1060 x188, 3015 x166, (units only) x165, 4020 x151
+  Chesapeake: Apartments x614, 1060 x187, 3015 x166, (units only) x165, 4020 x151
   Winston-Salem: (units only) x4
-  Newport News: A x243, C x21, R x3, (units only) x2, O x2
+  Newport News: A x241, C x16, (units only) x2, R x1
   Raleigh: (units only) x1641, MD x1
-  Portsmouth: (units only) x44, 20 x1
-  Virginia Beach: Multi Family x240, Commercial x20, Single Family or Duplex x17, Undeveloped x15, Town House x13
+  Portsmouth: (units only) x29, 20 x1
+  Virginia Beach: Multi Family x229, Commercial x15, Single Family or Duplex x8, Undeveloped x8, Town House x6
   Durham: (units only) x1
 
 Cities with parcels but NO multifamily found - their top use codes:
@@ -90,31 +89,31 @@ Cities with parcels but NO multifamily found - their top use codes:
 
 Why rows qualified as multifamily (suspicious bucket = code w/ small units):
   Richmond: units>=10: 672
-  Norfolk: learned code (no units): 96, units>=10: 65, code only (no units): 22
+  Norfolk: units>=10: 65, learned code (no units): 59, code only (no units): 21
   Greensboro: code only (no units): 900
-  Suffolk: learned code (no units): 32, units>=10: 18, code only (no units): 2
-  Hampton: code only (no units): 3,233, learned code (no units): 2,557, units>=10: 5
+  Suffolk: learned code (no units): 18, units>=10: 18, code only (no units): 2
+  Hampton: learned code (no units): 70, code only (no units): 2, units>=10: 2
   Atlanta: units>=10: 1,991
-  Chesapeake: units>=10: 1,832, learned code (no units): 22, code only (no units): 2
+  Chesapeake: units>=10: 1,832, learned code (no units): 14, code only (no units): 2
   Winston-Salem: units>=10: 4
-  Newport News: units>=10: 244, learned code (no units): 27
+  Newport News: units>=10: 244, learned code (no units): 16
   Raleigh: units>=10: 1,642
-  Portsmouth: learned code (no units): 45
-  Virginia Beach: units>=10: 222, learned code (no units): 92, code only (no units): 18
+  Portsmouth: learned code (no units): 30
+  Virginia Beach: units>=10: 222, learned code (no units): 55, code only (no units): 7
   Durham: units>=10: 1
 
 NOT counted - multifamily label but no unit count, in a city whose feed carries unit data (>= 50 parcels with a known 10+ count):
-  Virginia Beach: 16,046  (curated known apartments carrying a unit count: 47 of 157)
+  Virginia Beach: 16,057  (curated known apartments carrying a unit count: 25 of 87)
   Richmond: 5,038
-  Norfolk: 615  (curated known apartments carrying a unit count: 8 of 126)
-  Chesapeake: 132  (curated known apartments carrying a unit count: 37 of 61)
+  Norfolk: 616  (curated known apartments carrying a unit count: 7 of 87)
+  Chesapeake: 132  (curated known apartments carrying a unit count: 22 of 38)
 
 Attribute keys with NO mapping yet (add aliases in core/phase0.py):
   Richmond: PRECINCT, DISTRICT, LEGAL_DESC, GIS_ID, VGIN_QPID, LOCALITY, ASSESSMENT_DATE_1, ASSESSMENT_CHG_DESC_1, PROP_TYPE_2, PARCEL_LOCATION_CITY, PARCEL_LOCATION_STATE, PARCEL_LOCATION_ZIP, ASSESSMENT_DATE_2, ASSESSMENT_CHG_DESC_2, ASSESSMENT_DATE_3, ASSESSMENT_CHG_DESC_3, ASSESSMENT_DATE_4, ASSESSMENT_CHG_DESC_4, ASSESSMENT_DATE_5, ASSESSMENT_CHG_DESC_5, STYLE, HVAC, ASSOC_NAME, OWNER2
   Norfolk: tax_account_number, parcel_centroid_latitude, parcel_centroid_longitude, state_plane_x_coordinate, state_plane_y_coordinate, nearest_park, nearest_park_address, nearest_recreation_facility, nearest_recreation_facility_name, recreation_facility_phone, nearest_library, nearestlibrary_address, nearest_fire_hydrant, approximate_distance_to_nearest_fire_hydrant_ft_, u_s_house_representatives, u_s_house_representative_url, u_s_house_representative, u_s_house_representative_1, virginia_house_district, virginia_house_district_name, virginia_house_district_phone, virginia_house_district_web, precinct_name, polling_place
   Greensboro: CentroidXCoordinate, CentroidYCoordinat, NumberOfParts, INSIDE_X, INSIDE_Y, ORIG_FID, Owner_History, Total_Building_Value, DEED_DATE, Short_Parcel_ID, PARCEL_PK, Lot_Size, Condo, LOCATION_ADDR, Plat, PROPERTY_DESCR, Total_Land_Value, TOTAL_DEFERRED_VALUE, Total_Out_Building_Value, BLDG_CARD, Appraisal_Model_Code, GRADE, Structure_Size, Bathrooms
   Suffolk: VGIN_QPID, LOCALITY, LENGTH_UNIT, EC_ELEV_DATUM, EC_FLOOD_ZONE, BLDG_DIAGRAM, FIRM_STATUS, AGENCYURL, CURRENT_DATUM, LOWELEV_STAIRS, TAXMAPNO, COUNTY, EC_FLOOD_ZONE1, NOTES, HIGHWATER99, EC_FLOOD_ZONE2
-  Hampton: AGENCYURL, CALCAREA, PSTLADDRESS, MLADDRESS, MLCITY, MLSTATE, TAXMAPNO, SUBDIV, MLZIP5, VGIN_QPID, LOCALITY, EC_ELEV_DATUM, LENGTH_UNIT, CURRENT_DATUM, EC_FLOOD_ZONE, BLDG_DIAGRAM, FIRM_STATUS, LOWELEV_STAIRS, COUNTY, VGIN_GEOID, VGIN_LASTU, EC_FLOOD_ZONE1, NOTES, HIGHWATER99
+  Hampton: VGIN_QPID, LOCALITY, EC_ELEV_DATUM, LENGTH_UNIT, CURRENT_DATUM, EC_FLOOD_ZONE, BLDG_DIAGRAM, FIRM_STATUS, AGENCYURL, LOWELEV_STAIRS, COUNTY, TAXMAPNO, VGIN_GEOID, VGIN_LASTU, EC_FLOOD_ZONE1, NOTES, HIGHWATER99, NEW_ZONE_S, EC_FLOOD_1, EC_FLOOD_ZONE2, EC_FLOOD_2
   Atlanta: TaxYear, FeatureID, TaxDist, LUCode, NbrHood, AddrStreet, AddrNumber, OwnerAddr1, TotAssess, TotAppr, ImprAppr, OwnerAddr2, LandAssess, ImprAssess, LandAppr, LandAcres, AddrSuffix, ExCode, SITECITY, SITESTATE, TOT_APPR, LOWPARCELID, CNTASSDVAL, CVTTXCD
   Winston-Salem: BLKCNTRL, BLK, LOT, BLKLOT, TBLCNTRL, CNTRL, TAXPIN, TAXPIN_N, PINMAP, PINBLK, PINLOT, PINLOT_A, CALCULATEDACREAGE, TAXPIN16, PINLOT16, MLOT, PARCEL_PK, BLOCKLOT, REID_1, CURRENTOWNERADDRESS, CURRENTDEEDDATE, CURRENTDEEDSTAMPS, ASSESSMENTMETHOD, LASTQUALIFIEDSALEPRICE
   Raleigh: PIN_NUM, CALC_AREA, PARCEL_PK, MAP_NAME, ADDR1, DEED_ACRES, BILLCLASS, BILLING_CLASS_DECODE, PROPDESC, FULL_STREET_NAME, TOWNSHIP, TOWNSHIP_DECODE, OLD_PARCEL_NUMBER, OWNERSHIP, ACTIVITY, FUNCTION, STRUCTURE, SITE, TOTSTRUCTS, TOTUNITS, DEED_DATE, ADDR2, TOTAL_VALUE_ASSD, PLANNING_JURISDICTION
@@ -129,73 +128,56 @@ P0-1 GATE PASSED.
 P0-2 shadow parity: comparing against 13,693 legacy rows...
 
 legacy multifamily rows:  652
-matched to the 8R backbone: 636 (97.5%)  [97 by address, 534 by lat/lng, 5 by proximity]
-unit counts agree:        86/115
-year built agrees:        134/205
+matched to the 8R backbone: 632 (96.9%)  [97 by address, 512 by lat/lng, 23 by proximity]
+unit counts agree:        144/200
+year built agrees:        87/144
 
 comp-set replay subjects: 184  (+16 skipped - city has no 8R coordinates yet)
-avg comp-set overlap:     28.5%  (gate >= 90%)
-avg-rent delta:           28.4%  [signed +18.9%: systematic - the estimate runs HIGH; a calibration factor is the fix]  (gate <= 5%)
+avg comp-set overlap:     48.1%  (gate >= 90%)
+avg-rent delta:           27.3%  [signed +18.0%: systematic - the estimate runs HIGH; a calibration factor is the fix]  (gate <= 5%)
 
 P0-2 GATE: not met yet
-crosswalk persisted:      636 legacy->8R mappings (property_crosswalk)
-(+17 unit disagreements resolved by multi-parcel footprint totals)
-match rate, covered cities only: 97.4%  (cities whose feed has multifamily data)
+crosswalk persisted:      632 legacy->8R mappings (property_crosswalk)
+(+28 unit disagreements resolved by multi-parcel footprint totals)
+match rate, covered cities only: 96.7%  (cities whose feed has multifamily data)
 
 By city (legacy rows -> matched | backbone MF entities | w/ coords):
-  Virginia Beach    176 ->   174 |    221 |    221
+  Virginia Beach    176 ->   173 |    221 |    221
   Norfolk           130 ->   127 |     65 |     65
-  Newport News      124 ->   121 |    243 |    243
-  Hampton            77 ->    69 |  3,238 |  3,238
+  Newport News      124 ->   119 |    243 |    243
+  Hampton            77 ->    70 |      4 |      2
   Chesapeake         66 ->    66 |    517 |    517
   Portsmouth         45 ->    45 |      0 |      0   <- feed has no usable multifamily data
-  Suffolk            34 ->    34 |     20 |     20
+  Suffolk            34 ->    32 |     20 |     20
 
 Comp pool: label-only entities excluded in unit-rich cities: Virginia Beach 11,546, Norfolk 636, Chesapeake 133
 
 Largest unit-count disagreements (check these matches):
+  Acorn Grove: legacy 108 vs 8R 197
+  Adalay Bay: legacy 240 vs 8R 406
   Allure at Edinburgh: legacy 280 vs 8R 1310
   Arbors at Western Branch: legacy 163 vs 8R 104
   Catalina Crossing: legacy 124 vs 8R 300
   Clairmont at Jolliff Landing: legacy 304 vs 8R 101
+  Cottage Trails at Culpepper Landing: legacy 183 vs 8R 303
   Cottages at Great Bridge: legacy 128 vs 8R 50
-  Kingsbridge: legacy 382 vs 8R 105
-  Red Knot at Edinburgh: legacy 336 vs 8R 1202
-  Starling Village: legacy 597 vs 8R 1101
 
 Learning apartment use codes from matched properties:
-  Chesapeake: 12 known-MF parcels matched
-      [reject] code '1010': on 3 MF parcels, 49,920/94,764 citywide (52.7%) - 53% of the whole roll carries it - too common to mean apartments
+  Chesapeake: 18 known-MF parcels matched
+      [reject] code '1010': on 5 MF parcels, 49,920/94,764 citywide (52.7%) - 53% of the whole roll carries it - too common to mean apartments
+      [reject] code '1060': on 2 MF parcels, 7,135/94,764 citywide (7.5%) - only 2 supporting parcel(s), need 3
+      [reject] code '2000': on 2 MF parcels, 3,405/94,764 citywide (3.6%) - only 2 supporting parcel(s), need 3
+      [reject] code '4341': on 1 MF parcels, 67/94,764 citywide (0.1%) - only 1 supporting parcel(s), need 3
       [reject] code '4344': on 1 MF parcels, 176/94,764 citywide (0.2%) - only 1 supporting parcel(s), need 3
-      [reject] code '1060': on 1 MF parcels, 7,135/94,764 citywide (7.5%) - only 1 supporting parcel(s), need 3
       [reject] code '1050': on 1 MF parcels, 5,916/94,764 citywide (6.2%) - only 1 supporting parcel(s), need 3
+      [reject] code '7410': on 1 MF parcels, 772/94,764 citywide (0.8%) - only 1 supporting parcel(s), need 3
       [reject] code '2010': on 1 MF parcels, 7,064/94,764 citywide (7.5%) - only 1 supporting parcel(s), need 3
       [reject] code '7440': on 1 MF parcels, 10/94,764 citywide (0.0%) - only 1 supporting parcel(s), need 3
       [reject] code '4595': on 1 MF parcels, 20/94,764 citywide (0.0%) - only 1 supporting parcel(s), need 3
       [reject] code '4000': on 1 MF parcels, 909/94,764 citywide (1.0%) - only 1 supporting parcel(s), need 3
-      [reject] code '2000': on 1 MF parcels, 3,405/94,764 citywide (3.6%) - only 1 supporting parcel(s), need 3
       [reject] code '7430': on 1 MF parcels, 20/94,764 citywide (0.0%) - only 1 supporting parcel(s), need 3
-  Hampton: 56 known-MF parcels matched
-      [ACCEPT] code 'R7': on 24 MF parcels, 2,487/643,780 citywide (0.4%) - 43% of known MF, only 0.4% of the roll
-      [reject] code 'R5': on 5 MF parcels, 7,681/643,780 citywide (1.2%) - only 9% of this city's known MF, need 25%
-      [reject] code 'R8': on 4 MF parcels, 916/643,780 citywide (0.1%) - only 7% of this city's known MF, need 25%
-      [reject] code 'B2': on 3 MF parcels, 2,341/643,780 citywide (0.4%) - only 5% of this city's known MF, need 25%
-      [reject] code 'B4': on 3 MF parcels, 3,168/643,780 citywide (0.5%) - only 5% of this city's known MF, need 25%
-      [reject] code 'R9': on 2 MF parcels, 1,140/643,780 citywide (0.2%) - only 2 supporting parcel(s), need 3
-      [reject] code 'C2': on 2 MF parcels, 598/643,780 citywide (0.1%) - only 2 supporting parcel(s), need 3
-      [reject] code 'C1': on 2 MF parcels, 1,607/643,780 citywide (0.2%) - only 2 supporting parcel(s), need 3
-      [reject] code 'O2': on 2 MF parcels, 677/643,780 citywide (0.1%) - only 2 supporting parcel(s), need 3
-      [reject] code 'C3': on 1 MF parcels, 316/643,780 citywide (0.0%) - only 1 supporting parcel(s), need 3
-      [reject] code 'R4': on 1 MF parcels, 18,394/643,780 citywide (2.9%) - only 1 supporting parcel(s), need 3
-      [reject] code 'C4': on 1 MF parcels, 355/643,780 citywide (0.1%) - only 1 supporting parcel(s), need 3
-      [reject] code 'O1': on 1 MF parcels, 218/643,780 citywide (0.0%) - only 1 supporting parcel(s), need 3
-      [reject] code 'R2': on 1 MF parcels, 4,508/643,780 citywide (0.7%) - only 1 supporting parcel(s), need 3
-      [reject] code 'R3': on 1 MF parcels, 14,400/643,780 citywide (2.2%) - only 1 supporting parcel(s), need 3
-      [reject] code 'T5': on 1 MF parcels, 245/643,780 citywide (0.0%) - only 1 supporting parcel(s), need 3
-      [reject] code 'H1': on 1 MF parcels, 19/643,780 citywide (0.0%) - only 1 supporting parcel(s), need 3
-      [reject] code 'I1': on 1 MF parcels, 1,340/643,780 citywide (0.2%) - only 1 supporting parcel(s), need 3
   Portsmouth: 1 known-MF parcels matched
       [reject] code '20': on 1 MF parcels, 2/37,560 citywide (0.0%) - only 1 supporting parcel(s), need 3
   Virginia Beach: 1 known-MF parcels matched
       [reject] code '423': on 1 MF parcels, 1/164,017 citywide (0.0%) - only 1 supporting parcel(s), need 3
-  learned 1 code(s) - they take effect on the next run-phase0 (re-run to see the new counts)
+  no new codes met the evidence bar this run
