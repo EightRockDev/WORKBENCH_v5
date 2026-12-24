@@ -1,14 +1,13 @@
-autopilot rentbias @ 2026-12-24T01:23:12
+autopilot rentbias @ 2026-12-24T02:58:19
 
 ================================================================
 RENT BIAS — observed market rent vs the HUD FMR blend
 ================================================================
 
-Observed (rent_source='listings') rows: 3
+Observed (rent_source='listings') rows: 2
 
 -- Per-city ratio (observed ÷ FMR blend) --
   Norfolk          n=   1  median= 0.94x   <- sample too small
-  Chesapeake       n=   1  median= 1.01x   <- sample too small
   Portsmouth       n=   1  median= 0.80x   <- sample too small
 
 -- Verdict --
