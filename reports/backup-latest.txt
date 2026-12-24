@@ -1,5 +1,5 @@
-autopilot backup @ 2026-12-24T12:33:23
+autopilot backup @ 2026-12-24T13:33:29
 
-[backup] dumping to D:\Backup\8rw\workbench-20261224-123323.dump
+[backup] dumping to D:\Backup\8rw\workbench-20261224-133329.dump
 pg_dump: error: could not write to output file: No space left on device
 [backup] FAILED (pg_dump exit 1) - no dump written, next cycle retries
