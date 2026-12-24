@@ -1,7 +1,4 @@
-autopilot phase0 @ 2026-12-24T13:29:29
-
-phase0: inputs unchanged since the last build - rebuild skipped (ER_PHASE0_FORCE=1 to force).
-Last full report follows so the gate numbers stay in this cycle's report file:
+autopilot phase0 @ 2026-12-24T14:40:23
 
 Database: C:\WORKBENCH_V5\data\workbench.db
 Assessor records available: 4,307,343
@@ -29,24 +26,24 @@ Assessor feeds present (Hampton Roads):
   Virginia Beach    135,362  .../CAD_Basemap/FeatureServer/13
 
 Building the Eight Rock property backbone (properties_8r)...
-  [rent-signal] listings ingest: 39 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 2 stamped
+  [rent-signal] listings ingest: 39 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
 muni records scanned:      3,364,536
 parcels normalized:        3,364,536
-multifamily (>= 10 units): 7,889
+multifamily (>= 10 units): 8,025
 written to properties_8r:  3,364,536
 provisional (no-APN) ids:  1,164
 units derived from address points: 1,366  (skipped non-residential: 12,000)
 units bridged by geometry: 462  (Norfolk 193, Richmond 165, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
-rent estimates stamped (HUD FMR blend): 7,885
-rents from scraped listings: 2
+rent estimates stamped (HUD FMR blend): 8,020
+rents from scraped listings: 3
 unusable (no parcel/latlng): 0
 pruned from backbone (known < 10 units): 741,347  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
-Multifamily by city: Atlanta 1,991, Chesapeake 1,848, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 284, Newport News 260, Norfolk 145, Hampton 74, Suffolk 38, Portsmouth 30, Winston-Salem 4, Durham 1
+Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 271, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
   unit-bearing parcels   : 748,034
@@ -74,17 +71,17 @@ Geometry unit bridge (counts carried across parcel-id schemes):
 
 Top use codes classified multifamily (wrong codes here = bad aliasing):
   Richmond: R-48 Multi Family x165, B-4 Central Business x65, R-53 Multi Family x59, R-6 Single Family Attached x52, B-5 Central Business x51
-  Norfolk: Apartment x82, (units only) x45, Commercial x6, Single Family - Detached x4, Fourplex x2
+  Norfolk: Apartment x83, (units only) x73, Single Family - Detached x9, Commercial x7, Non-Taxable x4
   Greensboro: MULTI-FAMILY<4 x734, MULTI-FAMILY5> x166
-  Suffolk: (units only) x35, R5 Multi-Family Residential x2, Residential x1
-  Hampton: (units only) x67, Residential x3, R7 x2, R5 Multi-Family Residential x2
+  Suffolk: (units only) x49, R5 Multi-Family Residential x2, Residential x1
+  Hampton: (units only) x71, R7 x2, R5 Multi-Family Residential x2, Residential x1
   Atlanta: C3 x809, C4 x644, C5 x278, C1 x62, E1 x54
-  Chesapeake: Apartments x614, 1060 x187, 3015 x166, (units only) x165, 4020 x151
+  Chesapeake: Apartments x614, 1060 x188, 3015 x166, (units only) x165, 4020 x151
   Winston-Salem: (units only) x4
-  Newport News: A x241, C x16, (units only) x2, R x1
+  Newport News: A x243, C x21, R x3, (units only) x2, O x2
   Raleigh: (units only) x1641, MD x1
-  Portsmouth: (units only) x29, 20 x1
-  Virginia Beach: Multi Family x229, Commercial x15, Single Family or Duplex x8, Undeveloped x8, Town House x6
+  Portsmouth: (units only) x44, 20 x1
+  Virginia Beach: Multi Family x240, Commercial x20, Single Family or Duplex x17, Undeveloped x15, Town House x13
   Durham: (units only) x1
 
 Cities with parcels but NO multifamily found - their top use codes:
@@ -92,24 +89,24 @@ Cities with parcels but NO multifamily found - their top use codes:
 
 Why rows qualified as multifamily (suspicious bucket = code w/ small units):
   Richmond: units>=10: 672
-  Norfolk: units>=10: 65, learned code (no units): 59, code only (no units): 21
+  Norfolk: learned code (no units): 96, units>=10: 65, code only (no units): 22
   Greensboro: code only (no units): 900
-  Suffolk: learned code (no units): 18, units>=10: 18, code only (no units): 2
-  Hampton: learned code (no units): 70, code only (no units): 2, units>=10: 2
+  Suffolk: learned code (no units): 32, units>=10: 18, code only (no units): 2
+  Hampton: learned code (no units): 72, code only (no units): 2, units>=10: 2
   Atlanta: units>=10: 1,991
-  Chesapeake: units>=10: 1,832, learned code (no units): 14, code only (no units): 2
+  Chesapeake: units>=10: 1,832, learned code (no units): 22, code only (no units): 2
   Winston-Salem: units>=10: 4
-  Newport News: units>=10: 244, learned code (no units): 16
+  Newport News: units>=10: 244, learned code (no units): 27
   Raleigh: units>=10: 1,642
-  Portsmouth: learned code (no units): 30
-  Virginia Beach: units>=10: 222, learned code (no units): 55, code only (no units): 7
+  Portsmouth: learned code (no units): 45
+  Virginia Beach: units>=10: 222, learned code (no units): 92, code only (no units): 18
   Durham: units>=10: 1
 
 NOT counted - multifamily label but no unit count, in a city whose feed carries unit data (>= 50 parcels with a known 10+ count):
-  Virginia Beach: 16,057  (curated known apartments carrying a unit count: 25 of 87)
+  Virginia Beach: 16,046  (curated known apartments carrying a unit count: 47 of 157)
   Richmond: 5,038
-  Norfolk: 616  (curated known apartments carrying a unit count: 7 of 87)
-  Chesapeake: 132  (curated known apartments carrying a unit count: 22 of 38)
+  Norfolk: 615  (curated known apartments carrying a unit count: 8 of 126)
+  Chesapeake: 132  (curated known apartments carrying a unit count: 37 of 61)
 
 Attribute keys with NO mapping yet (add aliases in core/phase0.py):
   Richmond: PRECINCT, DISTRICT, LEGAL_DESC, GIS_ID, VGIN_QPID, LOCALITY, ASSESSMENT_DATE_1, ASSESSMENT_CHG_DESC_1, PROP_TYPE_2, PARCEL_LOCATION_CITY, PARCEL_LOCATION_STATE, PARCEL_LOCATION_ZIP, ASSESSMENT_DATE_2, ASSESSMENT_CHG_DESC_2, ASSESSMENT_DATE_3, ASSESSMENT_CHG_DESC_3, ASSESSMENT_DATE_4, ASSESSMENT_CHG_DESC_4, ASSESSMENT_DATE_5, ASSESSMENT_CHG_DESC_5, STYLE, HVAC, ASSOC_NAME, OWNER2
@@ -137,7 +134,7 @@ year built agrees:        87/144
 
 comp-set replay subjects: 184  (+16 skipped - city has no 8R coordinates yet)
 avg comp-set overlap:     48.1%  (gate >= 90%)
-avg-rent delta:           27.3%  [signed +18.0%: systematic - the estimate runs HIGH; a calibration factor is the fix]  (gate <= 5%)
+avg-rent delta:           27.2%  [signed +17.2%: systematic - the estimate runs HIGH; a calibration factor is the fix]  (gate <= 5%)
 
 P0-2 GATE: not met yet
 crosswalk persisted:      632 legacy->8R mappings (property_crosswalk)
