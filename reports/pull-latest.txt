@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-25T09:25:28
+autopilot pull @ 2026-12-25T11:18:53
 
 WORKBENCH muni-data ETL — 2026-12-25
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -28,5 +28,21 @@ WORKBENCH muni-data ETL — 2026-12-25
     + Richmond: https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Parcels_Richmond_Virginia/FeatureServer/0
   [fresh] Raleigh/assessor+sales: pulled within 3 days - keeping 440,410 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor+sales                  440410 records
+  [OK] Raleigh/permits                         185705 records
+  [OK] Greensboro/assessor                     223537 records
+  [OK] Durham/assessor                         134159 records
+  [OK] Durham/permits                               0 records
+  [OK] Winston-Salem/assessor+sales            168052 records
+  [OK] Atlanta/assessor                        171175 records
+  [OK] Atlanta/assessor                        373878 records
+  [OK] Nashville/assessor+sales                288374 records
+  [OK] Nashville/permits                        29431 records
+  [OK] Norfolk/assessor+sales                   74257 records
+  [OK] Norfolk/permits                         130403 records
+  [OK] Virginia Beach/permits                  115072 records
+  [OK] Newport News/assessor+sales              54439 records
+  [OK] Chesapeake/assessor                      92996 records
+  [OK] Atlanta/assessor                           244 records
+  [OK] Atlanta/assessor                           224 records
 
 !! step killed after 3600s (ER_AUTOPILOT_STEP_TIMEOUT / _DISCOVER_TIMEOUT) - a hung step must never wedge the cycle
