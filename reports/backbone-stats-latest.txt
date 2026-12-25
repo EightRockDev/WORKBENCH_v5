@@ -1,4 +1,4 @@
-autopilot backbonestats @ 2026-12-24T17:15:27
+autopilot backbonestats @ 2026-12-24T20:09:53
 
 Properties on the backbone, per metro/market:
 market                properties
@@ -6,11 +6,11 @@ Hampton Roads            541,523
 Nashville                288,273
 Greensboro               215,748
 Winston-Salem            167,856
-Raleigh                  134,533
+Raleigh                  134,508
 Durham-Chapel Hill       129,742
 Richmond                  72,926
 Atlanta                   69,035
-TOTAL                  1,619,636
+TOTAL                  1,619,611
 
 Multifamily unit stats (units >= 10), per city:
 city                count   min  median    max
