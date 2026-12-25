@@ -1,7 +1,7 @@
-autopilot phase0 @ 2026-12-24T16:46:12
+autopilot phase0 @ 2026-12-24T19:40:55
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,307,343
+Assessor records available: 4,307,341
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,564  .../Accela_base_map_pro/MapServer/0
@@ -29,32 +29,32 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 39 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,364,536
-parcels normalized:        3,364,536
+muni records scanned:      3,364,534
+parcels normalized:        3,364,534
 multifamily (>= 10 units): 8,025
-written to properties_8r:  3,364,536
-provisional (no-APN) ids:  1,164
+written to properties_8r:  3,364,534
+provisional (no-APN) ids:  1,162
 units derived from address points: 1,366  (skipped non-residential: 12,000)
 units bridged by geometry: 462  (Norfolk 193, Richmond 165, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
 rent estimates stamped (HUD FMR blend): 8,020
 rents from scraped listings: 3
 unusable (no parcel/latlng): 0
-pruned from backbone (known < 10 units): 741,347  (full roll kept in parcel_index)
+pruned from backbone (known < 10 units): 741,370  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
 Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 271, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
-  unit-bearing parcels   : 748,034
-  candidate parcels      : 1,107,055
+  unit-bearing parcels   : 748,057
+  candidate parcels      : 1,107,032
   merged                 : 307
-  rejected (too far)     : 593,710
-  rejected (same id form): 152,852
+  rejected (too far)     : 593,704
+  rejected (same id form): 152,881
   rejected (not mutual)  : 656
   rejected (ambiguous)   : 509
   merged by address      : 155
-  addr rejected (shared) : 830
+  addr rejected (shared) : 829
   addr rejected (coords) : 173
   Norfolk          sources     409  targets 134,282  merged   193   refused: far 119 / same-id 3 / not-mutual 0 / ambiguous 94   by-address 0 (shared 0, coords 0)
   Atlanta          sources 321,781  targets  67,116  merged    77   refused: far 253,472 / same-id 67,187 / not-mutual 650 / ambiguous 395   by-address 21 (shared 702, coords 16)
@@ -62,7 +62,7 @@ Geometry unit bridge (counts carried across parcel-id schemes):
   Hampton          sources     213  targets  52,833  merged     2   refused: far 31 / same-id 180 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Suffolk          sources     248  targets  49,405  merged     2   refused: far 162 / same-id 80 / not-mutual 0 / ambiguous 4   by-address 0 (shared 0, coords 0)
   Chesapeake       sources   2,051  targets  92,618  merged     1   refused: far 1,203 / same-id 847 / not-mutual 0 / ambiguous 0   by-address 0 (shared 12, coords 0)
-  Raleigh          sources 371,335  targets 132,208  merged     1   refused: far 298,958 / same-id 72,374 / not-mutual 1 / ambiguous 1   by-address 0 (shared 102, coords 156)
+  Raleigh          sources 371,358  targets 132,185  merged     1   refused: far 298,952 / same-id 72,403 / not-mutual 1 / ambiguous 1   by-address 0 (shared 101, coords 156)
   Durham           sources       4  targets 129,741  merged     0   refused: far 0 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Newport News     sources  46,673  targets   7,671  merged     0   refused: far 39,019 / same-id 7,654 / not-mutual 0 / ambiguous 0   by-address 0 (shared 7, coords 0)
   Portsmouth       sources       7  targets  37,544  merged     0   refused: far 3 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
@@ -116,7 +116,7 @@ Attribute keys with NO mapping yet (add aliases in core/phase0.py):
   Hampton: VGIN_QPID, LOCALITY, EC_ELEV_DATUM, LENGTH_UNIT, CURRENT_DATUM, EC_FLOOD_ZONE, BLDG_DIAGRAM, FIRM_STATUS, AGENCYURL, LOWELEV_STAIRS, COUNTY, TAXMAPNO, VGIN_GEOID, VGIN_LASTU, EC_FLOOD_ZONE1, NOTES, HIGHWATER99, NEW_ZONE_S, EC_FLOOD_1, EC_FLOOD_ZONE2, EC_FLOOD_2
   Atlanta: TaxYear, FeatureID, TaxDist, LUCode, NbrHood, AddrStreet, AddrNumber, OwnerAddr1, TotAssess, TotAppr, ImprAppr, OwnerAddr2, LandAssess, ImprAssess, LandAppr, LandAcres, AddrSuffix, ExCode, SITECITY, SITESTATE, TOT_APPR, LOWPARCELID, CNTASSDVAL, CVTTXCD
   Winston-Salem: BLKCNTRL, BLK, LOT, BLKLOT, TBLCNTRL, CNTRL, TAXPIN, TAXPIN_N, PINMAP, PINBLK, PINLOT, PINLOT_A, CALCULATEDACREAGE, TAXPIN16, PINLOT16, MLOT, PARCEL_PK, BLOCKLOT, REID_1, CURRENTOWNERADDRESS, CURRENTDEEDDATE, CURRENTDEEDSTAMPS, ASSESSMENTMETHOD, LASTQUALIFIEDSALEPRICE
-  Raleigh: PIN_NUM, CALC_AREA, PARCEL_PK, MAP_NAME, ADDR1, DEED_ACRES, BILLCLASS, BILLING_CLASS_DECODE, PROPDESC, FULL_STREET_NAME, TOWNSHIP, TOWNSHIP_DECODE, OLD_PARCEL_NUMBER, OWNERSHIP, ACTIVITY, FUNCTION, STRUCTURE, SITE, TOTSTRUCTS, TOTUNITS, DEED_DATE, ADDR2, TOTAL_VALUE_ASSD, PLANNING_JURISDICTION
+  Raleigh: PIN_NUM, CALC_AREA, MAP_NAME, ADDR1, DEED_ACRES, BILLCLASS, BILLING_CLASS_DECODE, PROPDESC, FULL_STREET_NAME, TOWNSHIP, TOWNSHIP_DECODE, OLD_PARCEL_NUMBER, PARCEL_PK, OWNERSHIP, ACTIVITY, FUNCTION, STRUCTURE, SITE, TOTSTRUCTS, TOTUNITS, DEED_DATE, ADDR2, PLANNING_JURISDICTION, LAND_CLASS
   Portsmouth: PREV_INST_, VGIN_QPID, LOCALITY, COMBLDFACT, COMPHDPRC1, COMFNDPRC2, COMECDPRC3, FRONT, LOC_ZIP, OWNER_ST_N, MP, ACRES_A, LOT_SEQ_A, ACPRICE_A, DEPR1_A, DEPR2_A, DEPR3_A, TOTVAL_A, ACRES_B, LOT_SEQ_B, ACPRICE_B, DEPR1_B, DEPR2_B, DEPR3_B
   Virginia Beach: CRNT_OWNER, OWNER_MAIL_ZIP, OWNER_MAIL_STATE, OWNER_MAIL_ADRS, OWNER_MAIL_CITY, PAR_GPIN, geodb_oid, SUBDIVISION, INSTRUMENT, STR_DIR
   Durham: FEATURE_KEY, PARCEL_TYPE, PARCEL_PK, AUT_SNAPSHOT_DATE, PIN_EXT, PIN_MAP, PIN_BLOCK, PIN_LOT, PROPERTY_DESCR, LOCATION_ADDR, SPEC_DIST, SPEC_DIST_PCNT, TOWNSHIP, CALCULATED_ACRES, DEEDED_ACRES, PROPERTY_OWNER, OWNER_MAIL_1, PHYADDR_LOCID, PHYADDR_STR_NUM, PHYADDR_STR, PHYADDR_STATE, VALUE_APPROACH, DEED_DATE, DEED_PATH
