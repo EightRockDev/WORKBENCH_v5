@@ -1,3 +1,3 @@
-autopilot saleindex @ 2026-12-25T19:16:41
+autopilot saleindex @ 2026-12-25T20:18:49
 
-[saleindex] fresh (muni stamp 5317900:324394974:2026-12-25T15:02:16:v3) - skipping
+[saleindex] scanned 5,317,900 muni rows -> 2,820,297 sale records indexed (stamp 5317900:324486576:2026-12-25T20:15:21:v3)
