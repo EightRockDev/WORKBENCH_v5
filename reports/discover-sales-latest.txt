@@ -1,6 +1,6 @@
-autopilot salesdiscovery @ 2026-12-26T17:14:41
+autopilot salesdiscovery @ 2026-12-26T19:14:05
 
-autopilot salesdiscovery @ 2026-12-26T17:14:42
+autopilot salesdiscovery @ 2026-12-26T19:14:05
 
 [sales-discovery] researching 21 localities across central catalogs (Socrata Discovery / ArcGIS Hub / CKAN-VA / HRGEO) - metadata only, no gated-domain reads
 
