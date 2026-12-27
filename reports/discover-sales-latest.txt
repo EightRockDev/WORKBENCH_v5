@@ -1,6 +1,6 @@
-autopilot salesdiscovery @ 2026-12-27T07:13:57
+autopilot salesdiscovery @ 2026-12-27T08:14:10
 
-autopilot salesdiscovery @ 2026-12-27T07:13:57
+autopilot salesdiscovery @ 2026-12-27T08:14:10
 
 [sales-discovery] researching 21 localities across central catalogs (Socrata Discovery / ArcGIS Hub / CKAN-VA / HRGEO) - metadata only, no gated-domain reads
 
@@ -23,9 +23,9 @@ autopilot salesdiscovery @ 2026-12-27T07:13:57
 
 [Chesapeake] 2 candidate(s), 0 strong (score>=60)
       5  [socrata-catalog] Transfer Development Rights and Purchase Development Rights
-         no cols  ->  https://opendata.maryland.gov/resource/rijg-dmbs
-      5  [socrata-catalog] Transfer Development Rights and Purchase Development Rights
          no cols  ->  https://opendata.maryland.gov/resource/8ccz-b8qi
+      5  [socrata-catalog] Transfer Development Rights and Purchase Development Rights
+         no cols  ->  https://opendata.maryland.gov/resource/rijg-dmbs
     !! arcgis-hub: hub query failed: HTTP 410
     !! hrgeo: hub query failed: HTTP 410
 
