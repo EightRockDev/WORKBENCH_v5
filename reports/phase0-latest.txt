@@ -1,7 +1,7 @@
-autopilot phase0 @ 2026-12-28T12:46:16
+autopilot phase0 @ 2026-12-28T15:54:42
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,307,554
+Assessor records available: 4,307,397
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,566  .../Accela_base_map_pro/MapServer/0
@@ -29,12 +29,12 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 40 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,364,747
-parcels normalized:        3,364,747
+muni records scanned:      3,364,590
+parcels normalized:        3,364,590
 multifamily (>= 10 units): 8,026
-written to properties_8r:  3,364,747
+written to properties_8r:  3,364,590
 provisional (no-APN) ids:  1,162
-units derived from address points: 1,370  (skipped non-residential: 11,999)
+units derived from address points: 1,370  (skipped non-residential: 11,997)
 units bridged by geometry: 464  (Norfolk 194, Richmond 166, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
 rent estimates stamped (HUD FMR blend): 8,021
