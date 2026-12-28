@@ -1,3 +1,3 @@
-autopilot listings @ 2026-12-28T00:31:42
+autopilot listings @ 2026-12-28T01:30:58
 
   [listings] fresh (pulled within 7 days, 18 favourites, generation 2) - skipping; 1,405 rent_listings rows on hand
