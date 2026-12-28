@@ -1,6 +1,6 @@
-autopilot salesdiscovery @ 2026-12-28T14:14:33
+autopilot salesdiscovery @ 2026-12-28T17:12:27
 
-autopilot salesdiscovery @ 2026-12-28T14:14:34
+autopilot salesdiscovery @ 2026-12-28T17:12:28
 
 [sales-discovery] researching 21 localities across central catalogs (Socrata Discovery / ArcGIS Hub / CKAN-VA / HRGEO) - metadata only, no gated-domain reads
 
@@ -52,7 +52,7 @@ autopilot salesdiscovery @ 2026-12-28T14:14:34
     !! arcgis-hub: hub query failed: HTTP 410
     !! hrgeo: hub query failed: HTTP 410
 
-[Norfolk] 27 candidate(s), 9 strong (score>=60)
+[Norfolk] 26 candidate(s), 8 strong (score>=60)
      95  [socrata-catalog] Property Assessment and Sales - FY23
          parcel=parcel_id, price=consideration, date=transfer_date  ->  https://data.norfolk.gov/resource/yvpm-8aid
      95  [socrata-catalog] Property Assessment and Sales - FY24
@@ -61,8 +61,8 @@ autopilot salesdiscovery @ 2026-12-28T14:14:34
          parcel=gpin, price=consideration, date=transfer_date  ->  https://data.norfolk.gov/resource/g7sg-tivf
      95  [socrata-catalog] Property Assessment and Sales - FY26
          price=consideration, parcel=parcel_id, date=transfer_date  ->  https://data.norfolk.gov/resource/m5ya-5grb
-     95  [socrata-catalog] Property Assessment and Sales - FY27
-         parcel=parcel_id, price=consideration, date=transfer_date  ->  https://data.norfolk.gov/resource/qva7-tzrf
+     85  [socrata-catalog] Property Assessment and Sales - FY21
+         parcel=parcel_id, date=transfer_date, price=consideration  ->  https://data.norfolk.gov/resource/8bfx-a5g8
 
 [Portsmouth] 0 candidate(s), 0 strong (score>=60)
     !! arcgis-hub: hub query failed: HTTP 410
@@ -90,5 +90,7 @@ autopilot salesdiscovery @ 2026-12-28T14:14:34
     !! arcgis-hub: hub query failed: HTTP 410
     !! hrgeo: hub query failed: HTTP 410
 
+[Winston-Salem] 0 candidate(s), 0 strong (score>=60)
+    !! arcgis-hub: hub query failed: HTTP 410
 
-!! step killed after 900s (ER_AUTOPILOT_STEP_TIMEOUT / _DISCOVER_TIMEOUT) - a hung step must never wedge the cycle
+[sales-discovery] wrote sales_feeds_candidates.json - promotion into SALES_SOURCES stays a reviewed edit (verified sources only)
