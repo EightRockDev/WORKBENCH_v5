@@ -1,4 +1,4 @@
-autopilot salespull @ 2026-12-28T15:27:40
+autopilot salespull @ 2026-12-28T17:33:10
 
 [sales] 21 localities tracked
 [sales] Alexandria: no parcels to probe - skip
