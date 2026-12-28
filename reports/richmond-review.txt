@@ -1,7 +1,7 @@
-autopilot richmondreview @ 2026-12-28T03:39:21
+autopilot richmondreview @ 2026-12-28T05:47:25
 
 ================================================================
-RICHMOND REVIEW  @ 2026-12-28T03:39:23
+RICHMOND REVIEW  @ 2026-12-28T05:47:27
 ================================================================
 
 -- 1. Backbone properties (properties_8r) --
@@ -13,7 +13,7 @@ Multifamily (units>=10): 672
   assessed value: n=671  min=1,000  median=2,935,000  max=121,303,000
 
 -- 2. Raw Richmond assessor rows on hand --
-    76,976  2026-12-23T04:21:08  files:rva.gov/assessor-real-estate
+    76,976  2026-12-28T04:36:57  files:rva.gov/assessor-real-estate
     76,879  2026-12-25T14:55:43  https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcel
      6,570  2026-12-25T14:56:35  https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Pa
      5,028  2026-12-26T17:34:09  https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Addresses/Fea
