@@ -1,6 +1,6 @@
-autopilot salesdiscovery @ 2026-12-28T06:14:23
+autopilot salesdiscovery @ 2026-12-28T07:14:13
 
-autopilot salesdiscovery @ 2026-12-28T06:14:24
+autopilot salesdiscovery @ 2026-12-28T07:14:14
 
 [sales-discovery] researching 21 localities across central catalogs (Socrata Discovery / ArcGIS Hub / CKAN-VA / HRGEO) - metadata only, no gated-domain reads
 
@@ -61,8 +61,8 @@ autopilot salesdiscovery @ 2026-12-28T06:14:24
          parcel=parcel_id, date=transfer_date, price=consideration  ->  https://data.norfolk.gov/resource/g7sg-tivf
      95  [socrata-catalog] Property Assessment and Sales - FY26
          date=transfer_date, price=consideration, parcel=parcel_id  ->  https://data.norfolk.gov/resource/m5ya-5grb
-     85  [socrata-catalog] Property Assessment and Sales - FY19
-         price=consideration, date=transfer_date, parcel=parcel_id  ->  https://data.norfolk.gov/resource/th3n-jr9u
+     85  [socrata-catalog] Property Assessment and Sales - FY20
+         date=transfer_date, parcel=gpin, price=consideration  ->  https://data.norfolk.gov/resource/pdf2-gh9c
 
 [Portsmouth] 0 candidate(s), 0 strong (score>=60)
     !! arcgis-hub: hub query failed: HTTP 410
