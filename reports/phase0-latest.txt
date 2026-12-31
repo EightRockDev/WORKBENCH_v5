@@ -1,4 +1,4 @@
-autopilot phase0 @ 2026-12-30T18:05:57
+autopilot phase0 @ 2026-12-30T20:16:09
 
 Database: C:\WORKBENCH_V5\data\workbench.db
 Assessor records available: 4,307,397
@@ -40,17 +40,17 @@ coords backfilled by address (multifamily): 0
 rent estimates stamped (HUD FMR blend): 8,021
 rents from scraped listings: 3
 unusable (no parcel/latlng): 0
-pruned from backbone (known < 10 units): 741,331  (full roll kept in parcel_index)
+pruned from backbone (known < 10 units): 741,335  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
 Multifamily by city: Atlanta 1,992, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 271, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
-  unit-bearing parcels   : 748,019
-  candidate parcels      : 1,107,179
+  unit-bearing parcels   : 748,023
+  candidate parcels      : 1,107,175
   merged                 : 310
-  rejected (too far)     : 593,678
-  rejected (same id form): 152,863
+  rejected (too far)     : 593,679
+  rejected (same id form): 152,866
   rejected (not mutual)  : 656
   rejected (ambiguous)   : 512
   merged by address      : 154
@@ -62,7 +62,7 @@ Geometry unit bridge (counts carried across parcel-id schemes):
   Hampton          sources     213  targets  52,833  merged     2   refused: far 31 / same-id 180 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Suffolk          sources     248  targets  49,405  merged     2   refused: far 162 / same-id 80 / not-mutual 0 / ambiguous 4   by-address 0 (shared 0, coords 0)
   Chesapeake       sources   2,052  targets  92,619  merged     1   refused: far 1,203 / same-id 848 / not-mutual 0 / ambiguous 0   by-address 0 (shared 12, coords 0)
-  Raleigh          sources 371,358  targets 132,185  merged     1   refused: far 298,952 / same-id 72,403 / not-mutual 1 / ambiguous 1   by-address 0 (shared 101, coords 156)
+  Raleigh          sources 371,362  targets 132,181  merged     1   refused: far 298,953 / same-id 72,406 / not-mutual 1 / ambiguous 1   by-address 0 (shared 101, coords 156)
   Durham           sources       4  targets 129,801  merged     0   refused: far 0 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
   Newport News     sources  46,673  targets   7,669  merged     0   refused: far 39,019 / same-id 7,654 / not-mutual 0 / ambiguous 0   by-address 0 (shared 7, coords 0)
   Portsmouth       sources       7  targets  37,544  merged     0   refused: far 3 / same-id 4 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
