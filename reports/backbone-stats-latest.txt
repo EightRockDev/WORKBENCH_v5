@@ -1,4 +1,4 @@
-autopilot backbonestats @ 2026-12-31T02:45:19
+autopilot backbonestats @ 2026-12-31T03:44:35
 
 Properties on the backbone, per metro/market:
 market                properties
