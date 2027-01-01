@@ -1,4 +1,4 @@
-autopilot phase0 @ 2027-01-01T00:11:50
+autopilot phase0 @ 2027-01-01T03:05:56
 
 Database: C:\WORKBENCH_V5\data\workbench.db
 Assessor records available: 4,307,572
@@ -34,21 +34,21 @@ parcels normalized:        3,364,765
 multifamily (>= 10 units): 8,029
 written to properties_8r:  3,364,765
 provisional (no-APN) ids:  1,162
-units derived from address points: 1,367  (skipped non-residential: 11,999)
-units bridged by geometry: 464  (Norfolk 194, Richmond 166, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
+units derived from address points: 1,368  (skipped non-residential: 11,999)
+units bridged by geometry: 465  (Norfolk 195, Richmond 166, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
 rent estimates stamped (HUD FMR blend): 8,024
 rents from scraped listings: 3
 unusable (no parcel/latlng): 0
-pruned from backbone (known < 10 units): 741,351  (full roll kept in parcel_index)
+pruned from backbone (known < 10 units): 741,352  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
 Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 275, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
-  unit-bearing parcels   : 748,042
-  candidate parcels      : 1,107,169
-  merged                 : 310
+  unit-bearing parcels   : 748,043
+  candidate parcels      : 1,107,167
+  merged                 : 311
   rejected (too far)     : 593,689
   rejected (same id form): 152,875
   rejected (not mutual)  : 656
@@ -56,7 +56,7 @@ Geometry unit bridge (counts carried across parcel-id schemes):
   merged by address      : 154
   addr rejected (shared) : 828
   addr rejected (coords) : 173
-  Norfolk          sources     410  targets 134,280  merged   194   refused: far 119 / same-id 3 / not-mutual 0 / ambiguous 94   by-address 0 (shared 0, coords 0)
+  Norfolk          sources     411  targets 134,278  merged   195   refused: far 119 / same-id 3 / not-mutual 0 / ambiguous 94   by-address 0 (shared 0, coords 0)
   Atlanta          sources 321,753  targets  67,144  merged    77   refused: far 253,454 / same-id 67,177 / not-mutual 650 / ambiguous 395   by-address 21 (shared 702, coords 16)
   Richmond         sources   5,028  targets  72,125  merged    33   refused: far 581 / same-id 4,391 / not-mutual 5 / ambiguous 18   by-address 133 (shared 3, coords 1)
   Hampton          sources     213  targets  52,833  merged     2   refused: far 31 / same-id 180 / not-mutual 0 / ambiguous 0   by-address 0 (shared 0, coords 0)
