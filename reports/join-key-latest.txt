@@ -1,4 +1,4 @@
-autopilot joinkey @ 2026-12-31T22:37:15
+autopilot joinkey @ 2027-01-01T01:01:59
 
 ====================================================================
 JOIN-KEY SCAN — Richmond
