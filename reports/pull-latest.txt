@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-31T17:25:21
+autopilot pull @ 2026-12-31T20:14:31
 
 WORKBENCH muni-data ETL — 2026-12-31
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -28,21 +28,43 @@ WORKBENCH muni-data ETL — 2026-12-31
     + Richmond: https://services.arcgis.com/ak2bo87wLfUpMrt1/arcgis/rest/services/Undeveloped_Parcels_Richmond_Virginia/FeatureServer/0
   [fresh] Raleigh/assessor+sales: pulled within 3 days - keeping 440,410 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor+sales                  440410 records
+  [fresh] Raleigh/permits: pulled within 3 days - keeping 185,733 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/permits                         185733 records
+  [fresh] Greensboro/assessor: pulled within 3 days - keeping 223,537 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Greensboro/assessor                     223537 records
+  [fresh] Durham/assessor: pulled within 3 days - keeping 134,157 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Durham/assessor                         134157 records
   [OK] Durham/permits                               0 records
+  [fresh] Winston-Salem/assessor+sales: pulled within 3 days - keeping 168,053 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Winston-Salem/assessor+sales            168053 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 171,175 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        171175 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 373,878 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                        373878 records
+  [fresh] Nashville/assessor+sales: pulled within 3 days - keeping 288,391 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/assessor+sales                288391 records
+  [fresh] Nashville/permits: pulled within 3 days - keeping 29,444 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Nashville/permits                        29444 records
+  [fresh] Norfolk/assessor+sales: pulled within 3 days - keeping 74,254 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/assessor+sales                   74254 records
+  [fresh] Norfolk/permits: pulled within 3 days - keeping 130,508 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Norfolk/permits                         130508 records
+  [fresh] Virginia Beach/permits: pulled within 3 days - keeping 115,393 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Virginia Beach/permits                  115393 records
+  [fresh] Newport News/assessor+sales: pulled within 3 days - keeping 54,439 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Newport News/assessor+sales              54439 records
+  [fresh] Chesapeake/assessor: pulled within 3 days - keeping 93,001 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Chesapeake/assessor                      93001 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 244 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           244 records
+  [fresh] Atlanta/assessor: pulled within 3 days - keeping 224 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           224 records
+  [OK] Raleigh/assessor                         61363 records
+  [OK] Raleigh/assessor                         61157 records
+  [OK] Virginia Beach/assessor                 219143 records
+  [OK] Virginia Beach/assessor                 135362 records
+  [OK] Chesapeake/assessor                     110566 records
+  [OK] Chesapeake/assessor                     116702 records
+  [OK] Chesapeake/assessor                      92557 records
 
 !! step killed after 3600s (ER_AUTOPILOT_STEP_TIMEOUT / _DISCOVER_TIMEOUT) - a hung step must never wedge the cycle
