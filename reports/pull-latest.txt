@@ -1,4 +1,4 @@
-autopilot pull @ 2026-12-31T20:14:31
+autopilot pull @ 2026-12-31T23:14:50
 
 WORKBENCH muni-data ETL — 2026-12-31
   discovered feeds loaded from data/feeds_extra.json: 24
@@ -59,12 +59,30 @@ WORKBENCH muni-data ETL — 2026-12-31
   [OK] Atlanta/assessor                           244 records
   [fresh] Atlanta/assessor: pulled within 3 days - keeping 224 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Atlanta/assessor                           224 records
+  [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,363 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61363 records
+  [fresh] Raleigh/assessor: pulled within 3 days - keeping 61,157 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Raleigh/assessor                         61157 records
+  [fresh] Virginia Beach/assessor: pulled within 3 days - keeping 219,143 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Virginia Beach/assessor                 219143 records
+  [fresh] Virginia Beach/assessor: pulled within 3 days - keeping 135,362 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Virginia Beach/assessor                 135362 records
+  [fresh] Chesapeake/assessor: pulled within 3 days - keeping 110,566 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Chesapeake/assessor                     110566 records
+  [fresh] Chesapeake/assessor: pulled within 3 days - keeping 116,702 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Chesapeake/assessor                     116702 records
+  [fresh] Chesapeake/assessor: pulled within 3 days - keeping 92,557 rows (ER_MUNI_FORCE=1 to re-pull)
   [OK] Chesapeake/assessor                      92557 records
-
-!! step killed after 3600s (ER_AUTOPILOT_STEP_TIMEOUT / _DISCOVER_TIMEOUT) - a hung step must never wedge the cycle
+  [OK] Hampton/assessor                         51800 records
+  [OK] Hampton/assessor                           703 records
+  [OK] Portsmouth/assessor                      36464 records
+  [OK] Portsmouth/assessor                      36241 records
+  [OK] Portsmouth/assessor                      36615 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,823 rows (ER_MUNI_FORCE=1 to re-pull)
+  [OK] Suffolk/assessor                          5823 records
+  [fresh] Suffolk/assessor: pulled within 3 days - keeping 5,775 rows (ER_MUNI_FORCE=1 to re-pull)
+  [OK] Suffolk/assessor                          5775 records
+  [ERR] Norfolk/assessor                       500 Server Error: Server Error for url: https://data.norfolk.gov/resource/ykcq-76im.json?%24limit=50000&%24offset=0&%24order=%3Aid
+  [ERR] Norfolk/assessor                       500 Server Error: Server Error for url: https://data.norfolk.gov/resource/ere7-kake.json?%24limit=50000&%24offset=0&%24order=%3Aid
+  [OK] Richmond/assessor                        76879 records
+  [OK] Richmond/assessor                         6570 records
