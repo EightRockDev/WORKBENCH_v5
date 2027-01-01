@@ -1,7 +1,7 @@
-autopilot phase0 @ 2026-12-31T18:59:49
+autopilot phase0 @ 2026-12-31T21:48:26
 
 Database: C:\WORKBENCH_V5\data\workbench.db
-Assessor records available: 4,307,415
+Assessor records available: 4,307,572
 
 Assessor feeds present (Hampton Roads):
   Chesapeake        110,566  .../Accela_base_map_pro/MapServer/0
@@ -29,21 +29,21 @@ Building the Eight Rock property backbone (properties_8r)...
   [rent-signal] listings ingest: 40 success rows -> 6 properties, 4 with usable rents, 3 in crosswalk -> 3 stamped
   [rent-signal] scraped but NOT in crosswalk (city has no backbone yet, or parity has not matched it): a5723e9a-8fad-41c2-ac5a-6927a468247b
 
-muni records scanned:      3,364,608
-parcels normalized:        3,364,608
-multifamily (>= 10 units): 8,028
-written to properties_8r:  3,364,608
+muni records scanned:      3,364,765
+parcels normalized:        3,364,765
+multifamily (>= 10 units): 8,029
+written to properties_8r:  3,364,765
 provisional (no-APN) ids:  1,162
-units derived from address points: 1,367  (skipped non-residential: 11,997)
+units derived from address points: 1,367  (skipped non-residential: 11,999)
 units bridged by geometry: 464  (Norfolk 194, Richmond 166, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
-rent estimates stamped (HUD FMR blend): 8,023
+rent estimates stamped (HUD FMR blend): 8,024
 rents from scraped listings: 3
 unusable (no parcel/latlng): 0
 pruned from backbone (known < 10 units): 741,351  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
-Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 274, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
+Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 275, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
   unit-bearing parcels   : 748,042
@@ -78,7 +78,7 @@ Top use codes classified multifamily (wrong codes here = bad aliasing):
   Atlanta: C3 x809, C4 x643, C5 x279, C1 x62, E1 x54
   Chesapeake: Apartments x614, 1060 x188, 3015 x166, (units only) x165, 4020 x151
   Winston-Salem: (units only) x4
-  Newport News: A x246, C x21, R x3, (units only) x2, O x2
+  Newport News: A x246, C x22, R x3, (units only) x2, O x2
   Raleigh: (units only) x1641, MD x1
   Portsmouth: (units only) x44, 20 x1
   Virginia Beach: Multi Family x240, Commercial x20, Single Family or Duplex x17, Undeveloped x15, Town House x13
@@ -96,7 +96,7 @@ Why rows qualified as multifamily (suspicious bucket = code w/ small units):
   Atlanta: units>=10: 1,991
   Chesapeake: units>=10: 1,832, learned code (no units): 22, code only (no units): 2
   Winston-Salem: units>=10: 4
-  Newport News: units>=10: 248, learned code (no units): 26
+  Newport News: units>=10: 248, learned code (no units): 27
   Raleigh: units>=10: 1,642
   Portsmouth: learned code (no units): 45
   Virginia Beach: units>=10: 222, learned code (no units): 92, code only (no units): 18
