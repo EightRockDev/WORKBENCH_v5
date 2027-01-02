@@ -1,7 +1,4 @@
-autopilot phase0 @ 2027-01-02T03:45:10
-
-phase0: inputs unchanged since the last build - rebuild skipped (ER_PHASE0_FORCE=1 to force).
-Last full report follows so the gate numbers stay in this cycle's report file:
+autopilot phase0 @ 2027-01-02T05:10:19
 
 Database: C:\WORKBENCH_V5\data\workbench.db
 Assessor records available: 4,443,029
@@ -35,19 +32,19 @@ Building the Eight Rock property backbone (properties_8r)...
 
 muni records scanned:      3,500,222
 parcels normalized:        3,500,222
-multifamily (>= 10 units): 7,998
+multifamily (>= 10 units): 8,029
 written to properties_8r:  3,500,222
 provisional (no-APN) ids:  1,162
 units derived from address points: 1,368  (skipped non-residential: 11,999)
 units bridged by geometry: 465  (Norfolk 195, Richmond 166, Atlanta 98, Hampton 2, Suffolk 2, Chesapeake 1, Raleigh 1)
 coords backfilled by address (multifamily): 0
-rent estimates stamped (HUD FMR blend): 7,993
+rent estimates stamped (HUD FMR blend): 8,024
 rents from scraped listings: 3
 unusable (no parcel/latlng): 0
 pruned from backbone (known < 10 units): 741,352  (full roll kept in parcel_index)
 P0-1 coverage:             100.0%  (gate >= 95%: PASS)
 
-Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 301, Newport News 275, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
+Multifamily by city: Atlanta 1,991, Chesapeake 1,856, Raleigh 1,642, Greensboro 900, Richmond 672, Virginia Beach 332, Newport News 275, Norfolk 183, Hampton 76, Suffolk 52, Portsmouth 45, Winston-Salem 4, Durham 1
 
 Geometry unit bridge (counts carried across parcel-id schemes):
   unit-bearing parcels   : 748,043
@@ -85,7 +82,7 @@ Top use codes classified multifamily (wrong codes here = bad aliasing):
   Newport News: A x246, C x22, R x3, (units only) x2, O x2
   Raleigh: (units only) x1641, MD x1
   Portsmouth: (units only) x44, 20 x1
-  Virginia Beach: Multi Family x227, Commercial x21, Single Family or Duplex x15, Undeveloped x13, Town House x10
+  Virginia Beach: Multi Family x240, Commercial x20, Single Family or Duplex x17, Undeveloped x15, Town House x13
   Durham: (units only) x1
 
 Cities with parcels but NO multifamily found - their top use codes:
@@ -103,11 +100,11 @@ Why rows qualified as multifamily (suspicious bucket = code w/ small units):
   Newport News: units>=10: 248, learned code (no units): 27
   Raleigh: units>=10: 1,642
   Portsmouth: learned code (no units): 45
-  Virginia Beach: units>=10: 222, learned code (no units): 74, code only (no units): 5
+  Virginia Beach: units>=10: 222, learned code (no units): 92, code only (no units): 18
   Durham: units>=10: 1
 
 NOT counted - multifamily label but no unit count, in a city whose feed carries unit data (>= 50 parcels with a known 10+ count):
-  Virginia Beach: 16,059  (curated known apartments carrying a unit count: 36 of 115)
+  Virginia Beach: 16,046  (curated known apartments carrying a unit count: 47 of 157)
   Richmond: 5,035
   Norfolk: 615  (curated known apartments carrying a unit count: 8 of 126)
   Chesapeake: 133  (curated known apartments carrying a unit count: 37 of 61)
@@ -138,7 +135,7 @@ year built agrees:        87/144
 
 comp-set replay subjects: 184  (+16 skipped - city has no 8R coordinates yet)
 avg comp-set overlap:     48.2%  (gate >= 90%)
-avg-rent delta:           28.0%  [signed +18.9%: systematic - the estimate runs HIGH; a calibration factor is the fix]  (gate <= 5%)
+avg-rent delta:           27.2%  [signed +17.2%: systematic - the estimate runs HIGH; a calibration factor is the fix]  (gate <= 5%)
 
 P0-2 GATE: not met yet
 crosswalk persisted:      632 legacy->8R mappings (property_crosswalk)
