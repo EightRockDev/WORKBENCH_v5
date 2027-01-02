@@ -1,31 +1,31 @@
-autopilot alerts @ 2027-01-01T20:55:13
+autopilot alerts @ 2027-01-01T23:02:25
 
-alert sweep, NEW this cycle: 140 multifamily, 84 unit-count moves, 0 ownership changes
-  closed 35 stale alert(s) whose property no longer qualifies as multifamily
-OPEN alerts (carried forward): 4754 - new_mf 4658, units_jump 96
-  showing the 25 most recent of 4754
-  [new_mf] New multifamily on the backbone: 8R-51810-cc77d472e2ad  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-9ab0206a8229  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-e356e5fc0107  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-970b8ca474f7  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-96a3c7314e76  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-4732ba41f396  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-11f1cf15cae4  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-5699378a5b0b  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-caa1a413c8b1  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-eb56db9c65e4  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-7ed42aee90e5  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-b224d9a7f670  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-5018b24beb23  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-1313c81f6f2d  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-531f2eb0953d  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-13d700f2c8fa  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-77890e290ba2  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-17f65da960ed  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-6a2e4ed03551  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51710-7c31a752873a  (? units · Norfolk)
-  [new_mf] New multifamily on the backbone: 8R-51810-Xdq9cxn96v  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-8c4631730020  (14 units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-73b8d01edd55  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-Xdq9ce9ee8  (? units · Virginia Beach)
-  [new_mf] New multifamily on the backbone: 8R-51810-6f548e82dfa4  (11 units · Virginia Beach)
+alert sweep, NEW this cycle: 0 multifamily, 0 unit-count moves, 0 ownership changes
+  closed 140 stale alert(s) whose property no longer qualifies as multifamily
+OPEN alerts (carried forward): 4614 - new_mf 4518, units_jump 96
+  showing the 25 most recent of 4614
+  [units_jump] Unit count moved: 8R-51810-91aa36f76999  (177 -> 12 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-f81314cb8bcf  (153 -> 13 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-7acd7eac8aa6  (193 -> 12 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-cdabc0b5849b  (112 -> 11 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-5c002e60ee66  (76 -> 14 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-0546d9ad838f  (113 -> 16 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-ea55082196af  (294 -> 25 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-216c2a8b16c2  (445 -> 22 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-f8525796e90a  (163 -> 12 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-9f8a058b76f1  (70 -> 13 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-43507bb92a25  (100 -> 13 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-6fcdf0d0a1d3  (167 -> 20 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-1c567f778a36  (104 -> 11 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-09195b0110c0  (96 -> 13 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-9ec514207634  (94 -> 11 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-3bed0622f1f4  (88 -> 11 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-4e66f05c07c5  (91 -> 16 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-d6b4ab4c2304  (175 -> 18 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-963283651c6e  (157 -> 12 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-c3803fe0dace  (402 -> 20 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-1fb4dfed14da  (227 -> 27 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-1243793d2ad5  (127 -> 28 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-594d89487c51  (302 -> 19 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-ac23344c9c22  (77 -> 14 units · Virginia Beach)
+  [units_jump] Unit count moved: 8R-51810-28225c6ab8c7  (200 -> 15 units · Virginia Beach)
