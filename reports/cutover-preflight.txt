@@ -1,11 +1,11 @@
-autopilot preflight @ 2027-01-01T20:55:32
+autopilot preflight @ 2027-01-01T23:02:44
 
     (no local deals tables - pilot Postgres migrated at flip)
 
   [PASS] P0-1 coverage 100.0% (>= 95%)
-  [----] comp overlap 48.3% (>= 90%)
-  [----] rent delta 27.7% (<= 5%, must be MEASURED)
+  [----] comp overlap 48.2% (>= 90%)
+  [----] rent delta 28.0% (<= 5%, must be MEASURED)
   [PASS] crosswalk materialized (632 mappings)
-  [PASS] rent coverage 99.0% of 8,134 MF rows (hud_fmr: 8,052, listings: 3, none: 79)
+  [PASS] rent coverage 99.0% of 8,027 MF rows (hud_fmr: 7,947, listings: 3, none: 77)
 
 CUTOVER PREFLIGHT: not ready - unmet items marked [----] above.
